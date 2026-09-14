@@ -1,5 +1,6 @@
 import { hasTypingBetween } from "./typing-rhythm";
 import { TYPING_PCM, TYPING_SAMPLE_RATE } from "./typing-samples";
+import { assetUrl } from "./asset-url";
 export type Sound =
   | "page-open"
   | "page-close"
@@ -314,6 +315,8 @@ export class TerminalAudio {
   private stemGains: GainNode[] = [];
   private buffers?: AudioBuffer[];
   private loading?: Promise<void>;
+  private fetching?: Promise<ArrayBuffer[]>;
+  private musicData?: ArrayBuffer[];
   private tracks: AudioBufferSourceNode[] = [];
   private voices: ReturnType<typeof synthesizeSound>[] = [];
   private lastSound = new Map<Sound, number>();
@@ -328,6 +331,13 @@ export class TerminalAudio {
   private suspension: Promise<void> = Promise.resolve();
   private bootMix = -1;
   private playedKeys = 0;
+  private entryPending = false;
+  private hostPaused = false;
+  setHostPaused(paused: boolean) {
+    this.hostPaused = paused;
+    if (paused) this.hide();
+    else this.visibility();
+  }
   constructor() {
     document.addEventListener("pointerdown", this.gesture, { capture: true });
     document.addEventListener("keydown", this.gesture, { capture: true });
@@ -336,13 +346,38 @@ export class TerminalAudio {
     window.addEventListener("pageshow", this.visibility);
   }
   private gesture = () => {
+    if (this.entryPending) return;
     this.unlocked = true;
     void this.activate();
   };
+  holdForEntry() {
+    this.entryPending = true;
+  }
+  releaseEntry() {
+    this.entryPending = false;
+  }
+  cancelEntry() {
+    this.hide();
+  }
   async unlock() {
     this.unlocked = true;
     await this.activate();
-    return this.context?.state === "running";
+    return this.context?.state === "running" && (!this.prefs.music || Boolean(this.buffers));
+  }
+  // Fetch compressed tracks while the entry screen is visible; create/resume
+  // the audio device only from a real click or keyboard activation.
+  prepareMusic() {
+    if (this.musicData) return Promise.resolve(this.musicData);
+    this.fetching ??= Promise.all(STEMS.map(async name => {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
+      try {
+        const response = await fetch(assetUrl(`audio/${name}.ogg`), { signal: controller.signal });
+        if (!response.ok) throw new Error(`Music ${name}: ${response.status}`);
+        return await response.arrayBuffer();
+      } finally { clearTimeout(timeout); }
+    })).then(data => this.musicData = data).finally(() => { this.fetching = undefined; });
+    return this.fetching;
   }
   restartBoot() {
     this.stopEffects();
@@ -359,7 +394,7 @@ export class TerminalAudio {
   private visibility = () => {
     this.bootTime = null;
     if (document.hidden) this.hide();
-    else if (this.unlocked) void this.activate();
+    else if (this.unlocked && !this.entryPending) void this.activate();
   };
   configure(prefs: AudioPreferences) {
     this.prefs = {
@@ -384,7 +419,7 @@ export class TerminalAudio {
     if (!this.prefs.sound) this.stopEffects();
     if (!this.prefs.music) this.stopMusic();
     if (!this.prefs.sound && !this.prefs.music) this.hide();
-    else if (this.unlocked) void this.activate();
+    else if (this.unlocked && !this.entryPending) void this.activate();
   }
   private createContext() {
     const c = (this.context = new AudioContext()),
@@ -418,6 +453,7 @@ export class TerminalAudio {
   private async activate() {
     if (
       this.disposed ||
+      this.hostPaused ||
       document.hidden ||
       !this.unlocked ||
       (!this.prefs.sound && !this.prefs.music)
@@ -426,9 +462,12 @@ export class TerminalAudio {
     const id = ++this.requestId;
     try {
       const c = this.context ?? this.createContext();
-      await this.suspension;
+      // Call resume before awaiting network or an earlier suspension so the
+      // browser observes this call in the user's activation handler.
+      const resume = c.state === "running" ? Promise.resolve() : c.resume();
+      await Promise.all([this.suspension, resume]);
       if (id !== this.requestId || this.disposed || document.hidden) return;
-      if (c.state === "suspended") await c.resume();
+      if (c.state !== "running") return;
       if (id !== this.requestId || document.hidden || this.disposed) return;
       if (this.prefs.music) {
         await this.loadMusic(c);
@@ -440,13 +479,8 @@ export class TerminalAudio {
   }
   private loadMusic(c: AudioContext) {
     if (this.buffers) return Promise.resolve();
-    this.loading ??= Promise.all(
-      STEMS.map(async (name) => {
-        const response = await fetch(`/audio/${name}.ogg`);
-        if (!response.ok) throw new Error(`Music ${name}: ${response.status}`);
-        return c.decodeAudioData(await response.arrayBuffer());
-      }),
-    )
+    this.loading ??= this.prepareMusic()
+      .then(data => Promise.all(data.map(bytes => c.decodeAudioData(bytes.slice(0)))))
       .then((buffers) => {
         this.buffers = buffers;
         this.error = "";
@@ -462,6 +496,7 @@ export class TerminalAudio {
       !c ||
       c.state !== "running" ||
       !this.buffers ||
+      this.hostPaused ||
       this.tracks.length ||
       !this.prefs.music ||
       this.disposed ||
@@ -537,6 +572,7 @@ export class TerminalAudio {
     const c = this.context;
     if (
       !this.prefs.sound ||
+      this.hostPaused ||
       !c ||
       c.state !== "running" ||
       document.hidden ||
@@ -554,7 +590,11 @@ export class TerminalAudio {
     this.lastSound.set(type, now);
     this.voices = this.voices.filter((v) => v.end > now);
     if (this.voices.length >= 10) this.voices.shift()!.stop(now);
-    this.voices.push(synthesizeSound(c, this.effects!, type, now + 0.004, pan));
+    const voice = synthesizeSound(c, this.effects!, type, now + 0.004, pan);
+    this.voices.push(voice);
+    if (this.prefs.soundVolume > 0) window.dispatchEvent(new CustomEvent("rhine-local-sound", {
+      detail: { until: performance.now() / 1000 + Math.max(0, voice.end - now) + .2 },
+    }));
     if (type === "key") this.playedKeys++;
     if (
       ["open", "brand", "welcome", "array", "explode", "assemble"].includes(

@@ -1,4 +1,6 @@
 import * as THREE from "three";
+import { disposeThreeTree } from "./three-resources";
+import { themeEnvironment } from "./theme-material";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { createArchiveLighting } from "./archive-lighting";
 import { damp } from "./motion";
@@ -26,11 +28,30 @@ const PARTS = [
 
 type ModelSource = { model: THREE.Group; dispose: () => void; setClarity?: (value: number) => void };
 export class ModelViewer {
+  private themeAmount = 0;
+  setTheme(value: number) { this.themeAmount = value; }
   readonly root: HTMLElement;
   private canvasHost: HTMLElement;
   private renderer: THREE.WebGLRenderer;
   private pipeline: ReturnType<typeof createViewerPipeline>;
   private quality = normalizeQuality(undefined);
+  private superPerformance = false;
+  dispose() {
+    this.request++;
+    if (this.isOpen) this.finishClose();
+    this.controls.dispose();
+    disposeThreeTree(this.scene);
+    for (const pass of this.pipeline.composer.passes) pass.dispose();
+    this.pipeline.composer.dispose();
+    this.renderer.dispose();
+    this.renderer.forceContextLoss();
+    this.root.remove();
+  }
+  setSuperPerformance(enabled: boolean) {
+    if (this.superPerformance === enabled) return;
+    this.superPerformance = enabled;
+    this.resize();
+  }
   private appliedQuality = "";
   private scene = new THREE.Scene();
   private camera = new THREE.PerspectiveCamera(34, 16 / 9, 0.3, 120);
@@ -128,6 +149,8 @@ export class ModelViewer {
     this.controls.maxDistance = 28;
     this.controls.maxTargetRadius = 5;
     this.controls.screenSpacePanning = true;
+    this.controls.touches.ONE = THREE.TOUCH.ROTATE;
+    this.controls.touches.TWO = THREE.TOUCH.DOLLY_PAN;
     this.controls.enabled = false;
     this.controls.update();
     this.cameraMotion.snap(this.controlCamera, this.controls.target);
@@ -514,15 +537,23 @@ export class ModelViewer {
       this.pipeline.composer,
       this.canvasHost,
       this.quality,
+      this.superPerformance,
     );
     this.camera.aspect = width / height;
     this.camera.updateProjectionMatrix();
     this.controlCamera.aspect = this.camera.aspect;
     this.controlCamera.updateProjectionMatrix();
+    const touch = matchMedia("(pointer: coarse)").matches;
+    const help = this.root.querySelector(".viewer-help")!;
+    help.innerHTML = touch
+      ? "<span>单指旋转</span><span>双指缩放 / 平移</span>"
+      : "<span>拖动旋转</span><span>↑ ↓ ← → 平移</span><span>滚轮缩放</span>";
   }
 
   update(time: number) {
     if (!this.isOpen) return;
+    themeEnvironment(this.scene, this.renderer, this.themeAmount);
+    this.source?.model.traverse(child => { if (child.userData.themeAmount) child.userData.themeAmount.value = this.themeAmount; });
     const dt = Math.min(this.lastTime ? time - this.lastTime : 1 / 60, 0.05);
     this.lastTime = time;
     if (this.source) {
@@ -549,6 +580,14 @@ export class ModelViewer {
       dt,
       this.reduced,
     );
+    const portrait = this.root.closest<HTMLElement>("[data-layout]")?.dataset.layout === "portrait";
+    const zoom = portrait ? Math.min(1.15, this.camera.aspect / 0.85) / (1 + 0.08 * this.spread.value) : 1;
+    if (this.camera.zoom !== zoom) {
+      this.camera.zoom = zoom;
+      this.controlCamera.zoom = zoom;
+      this.camera.updateProjectionMatrix();
+      this.controlCamera.updateProjectionMatrix();
+    }
     // Match the detail scene's gentle haze without washing out the object as
     // the user zooms. The assembled model is centered on the world origin.
     const fog = this.scene.fog as THREE.Fog;
