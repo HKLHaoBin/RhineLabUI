@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-022 / 歌词工具链
-LYRIC TOOLCHAIN
+FILE X-022 / 千星棋域
+QIANXING SANDBOX
 
-领域：格式工具
-时间：2024.11 — 2026.05
-角色：独立作者
-访问范围：OPEN SOURCE
+领域：玩法协作
+时间：2026.09 — 2026.10
+角色：协作发起人
+访问范围：RESTRICTED
 
-围绕逐字歌词格式维护的一组小工具：TTML 转 LYS、QRC 转换修正、歌词顺序可视化编辑器、音节合并与 amll 导出修正。
+《原神》千星沙箱玩法开发协作体系：让 AI 先列全量原件与节点图，再逐张写伪代码并分工，沉淀玩法文档与模拟器工作流。
 
 要点记录
-1. 多个工具以 GitHub Issues + Actions 自动化处理。
-2. 覆盖 TTML、LYS、QRC 与 Lyricify 生态。
-3. 自 2024 年延续至今，部分被社区使用。
+1. 原件清单 → 节点图五要素 → 伪代码 → 分工。
+2. Lua 客户端脚本与 Cursor Skills 协作。
+3. 公开 qianxing-sandbox 供协作者复用。
 
-延伸参考：https://github.com/HKLHaoBin/ttml_to_lys
+延伸参考：https://github.com/HKLHaoBin/qianxing-sandbox
 本文为个人履历与项目记录的精简条目。

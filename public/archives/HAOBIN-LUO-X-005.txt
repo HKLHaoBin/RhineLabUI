@@ -7,12 +7,12 @@ OPEN SOURCE TRACK
 角色：维护者 · 贡献者
 访问范围：PUBLIC RECORD
 
-从歌词工具链起步，成为 OpenLess Android 作者与维护者、LyricSphere 独立作者；公开仓库 86 个，累计 313 个 PR、220 个已合并。
+从歌词工具起步，成为 OpenLess Android 作者与维护者、LyricSphere 独立作者。公开仓库 86 个，全账号累计 313 个 PR、220 个已合并、374 个 Issue。
 
 要点记录
-1. 全账号累计 374 个 Issue，覆盖多个上游社区。
-2. OpenLess 上游 133 个 PR、99 个已合并。
-3. LyricSphere 39 Star；hermes-android 53 个合并 PR。
+1. OpenLess 上游 133 个 PR、99 个已合并。
+2. hermes-android 仓库内 64 个 PR、53 个已合并。
+3. tianshu 23/17、novel 17/12、AutoTaskPlanner 9/9。
 
 延伸参考：https://github.com/HKLHaoBin
 本文为个人履历与项目记录的精简条目。

@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-008 / 求职方向
-CAREER TARGET
+FILE X-008 / LyricSphere
+LYRICSPHERE
 
-领域：职业
-时间：2027 届
-角色：软件开发
-访问范围：PUBLIC RECORD
+领域：歌词系统
+时间：2025.02 — 至今
+角色：独立开发 / 维护者
+访问范围：OPEN SOURCE
 
-期望在深圳从事软件开发，方向为客户端、微信小程序或后端；到岗时间随时，薪资面议。
+歌词管理与实时显示系统，39 Star，已发布 v10.0.0；前身为本地项目 Famyliam，经一年重写演进为全栈交付的公开版本。
 
 要点记录
-1. 期望城市：深圳；当前常驻广州。
-2. 求职材料：本档案站与 GitHub 公开项目。
-3. 关注能把产品从 0 做到上线的团队。
+1. FastAPI + 原生前端 + Android 模块，全栈交付。
+2. LRC / LYS / TTML / LQE 编辑转换与 AI 翻译。
+3. 逐音节动画、实时同步与自动备份轮换。
 
-延伸参考：https://github.com/HKLHaoBin
+延伸参考：https://github.com/HKLHaoBin/LyricSphere
 本文为个人履历与项目记录的精简条目。

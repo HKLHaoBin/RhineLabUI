@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-019 / 账号库存 CLI
-ACCOUNT INVENTORY CLI
+FILE X-019 / 奇迹智能英语
+MIRACLE ENGLISH
 
-领域：效率工具
-时间：2026.05 — 2026.06
-角色：独立作者
-访问范围：OPEN SOURCE
+领域：实习项目
+时间：2025.01 — 至今
+角色：全栈维护者
+访问范围：RESTRICTED
 
-账号库存管理命令行工具：录入、FIFO 出库、自动复制剪贴板、查重与查找；后扩展 Web 一体模式，是「账栈」的前身。
+面向英语单词记忆的小程序产品：8 种学习模式、82 门内置课程，配套云同步、授权与管理后台；从 Android 版本移植而来，已上线生产并迭代至 8.0.98。
 
 要点记录
-1. Python 3.10+、SQLite、FastAPI 与 Next.js 前端。
-2. GitHub Actions 自动递增版本并发布 Windows exe。
-3. 批量粘贴、出库二次确认与多数据库注册表。
+1. uni-app + Vue 3 小程序，分包与按需加载。
+2. FastAPI + PostgreSQL + Redis 的同步与支付链路。
+3. 16 条竖屏教程视频与完整管理后台。闭源，仅展示脱敏描述。
 
-延伸参考：https://github.com/HKLHaoBin/account-inventory-cli
+延伸参考：https://github.com/HKLHaoBin
 本文为个人履历与项目记录的精简条目。

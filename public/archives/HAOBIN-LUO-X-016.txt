@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-016 / 绳网 Flutter
-YINENGBEI INTER KNOT
+FILE X-016 / 文档写作框架
+DIATAXIS SKILL
 
-领域：跨平台 App
-时间：2026.02 — 2026.05
+领域：文档工程
+时间：2026.09
 角色：独立作者
 访问范围：OPEN SOURCE
 
-基于 Flutter 的跨平台游戏交流论坛，同一代码库覆盖 Android、iOS 与桌面端，已上线 sw.tiwat.cn。
+基于 Diátaxis 方法论的文档写作 Skill：把教程、操作指南、参考与解释四类文档的边界写进 AI 的写作流程，CC BY-SA 4.0。
 
 要点记录
-1. Dart 代码约 72 万字节，多端一致体验。
-2. 从零完成全端开发与发布。
-3. 作为 Flutter 跨平台实践样本保留。
+1. 四象限判据决定文档类型与结构。
+2. 配套审阅清单与反例对照。
+3. 用于本人全部项目的文档产出。
 
-延伸参考：https://github.com/HKLHaoBin/yinengbei-inter-knot
+延伸参考：https://github.com/HKLHaoBin/skill-diataxis
 本文为个人履历与项目记录的精简条目。

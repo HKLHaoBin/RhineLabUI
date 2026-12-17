@@ -3,14 +3,14 @@
     "个人档案",
     "开源作品",
     "工程实践",
-    "行业项目",
+    "项目实践",
     "研究记录"
   ],
   "columns": [
+    "项目实践",
     "开源作品",
-    "工程实践",
     "个人档案",
-    "行业项目",
+    "工程实践",
     "研究记录"
   ],
   "records": [
@@ -23,7 +23,7 @@
       "date": "持续更新",
       "lead": "本人",
       "clearance": "PUBLIC RECORD",
-      "abstract": "罗浩彬，20 岁，广州涉外经济职业技术学院计算机应用技术专业 2027 届学生。独立开发者与开源维护者，专注客户端、跨端与工程工具。",
+      "abstract": "罗浩彬，20 岁，广州涉外经济职业技术学院计算机应用技术专业 2027 届学生。独立开发者与开源维护者，专注客户端、跨端与工程工具，把每个想法都做成可验证、可交付的完整产品。",
       "findings": [
         "以可验证的方式工作：测试、真机验收、自动发版。",
         "把过程沉淀为文档、Skills 与可复用工具。",
@@ -37,14 +37,14 @@
       "en": "ACADEMIC PATH",
       "department": "教育",
       "category": "个人档案",
-      "date": "2025.09 — 2027.06",
+      "date": "2022.09 — 2027.06",
       "lead": "在读 · 专科",
       "clearance": "PUBLIC RECORD",
-      "abstract": "就读广州涉外经济职业技术学院计算机应用技术专业，2027 届专科；主修 Java、数据库原理、计算机网络与 Web 前端开发，备考广东省普通专升本。",
+      "abstract": "中高职贯通培养：2022 年起就读广州涉外经济职业技术学院中职部，现于计算机应用技术专业就读，2027 届专科，备考广东省普通专升本。",
       "findings": [
-        "2022.09 — 2025.06 就读中职部，中高职贯通培养。",
-        "校内课程覆盖 Java、数据库、网络与 Web 前端。",
-        "在读校内专升本升学班，备考广东省普通专升本。"
+        "主修 Java、数据库原理、计算机网络与 Web 前端。",
+        "在读校内专升本升学班，系统备考。",
+        "课堂之外以开源项目补足工程实践。"
       ],
       "source": "https://github.com/HKLHaoBin"
     },
@@ -74,11 +74,11 @@
       "date": "2025.01 — 2025.07",
       "lead": "软件开发实习生",
       "clearance": "PUBLIC RECORD",
-      "abstract": "在深圳市时代先锋软件有限公司实习，参与「奇迹智能英语」从 Android 到微信小程序的移植，补上云同步、授权与管理后台，并持续维护至生产版本。",
+      "abstract": "在深圳市时代先锋软件有限公司实习半年，独立承担「奇迹智能英语」从 Android 到微信小程序的移植与持续维护，完整经历从学习模式到支付上线的全过程。",
       "findings": [
-        "把已有 Android 背单词产品迁移为 uni-app 小程序。",
-        "从学习模式做到登录同步与支付接口。",
-        "实习结束后继续维护，体验版迭代至 8.0.98。"
+        "从零学习 uni-app 并完成产品级移植。",
+        "补上云同步、授权与管理后台三条链路。",
+        "实习结束后仍持续维护，迭代至 8.0.98。"
       ],
       "source": "https://github.com/HKLHaoBin"
     },
@@ -91,67 +91,33 @@
       "date": "2024 — 至今",
       "lead": "维护者 · 贡献者",
       "clearance": "PUBLIC RECORD",
-      "abstract": "从歌词工具链起步，成为 OpenLess Android 作者与维护者、LyricSphere 独立作者；公开仓库 86 个，累计 313 个 PR、220 个已合并。",
+      "abstract": "从歌词工具起步，成为 OpenLess Android 作者与维护者、LyricSphere 独立作者。公开仓库 86 个，全账号累计 313 个 PR、220 个已合并、374 个 Issue。",
       "findings": [
-        "全账号累计 374 个 Issue，覆盖多个上游社区。",
         "OpenLess 上游 133 个 PR、99 个已合并。",
-        "LyricSphere 39 Star；hermes-android 53 个合并 PR。"
+        "hermes-android 仓库内 64 个 PR、53 个已合并。",
+        "tianshu 23/17、novel 17/12、AutoTaskPlanner 9/9。"
       ],
       "source": "https://github.com/HKLHaoBin"
     },
     {
       "id": "X-006",
-      "title": "工作方法",
-      "en": "WORKING METHOD",
-      "department": "方法",
-      "category": "个人档案",
-      "date": "持续更新",
-      "lead": "工程习惯",
-      "clearance": "PUBLIC RECORD",
-      "abstract": "用可验证的方式推进工作：先写测试、做真机验收、用 GitHub Actions 发版，再把踩过的坑沉淀成文档与工具。",
-      "findings": [
-        "以证据与回执确认完成，不把构建成功当作完成。",
-        "自动发版、签名门禁与容器内回归成为默认配置。",
-        "把经验整理为 Skills、插件与开源参考实现。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-007",
-      "title": "联系渠道",
-      "en": "CONTACT CHANNELS",
+      "title": "联系与求职",
+      "en": "CONTACT & CAREER",
       "department": "联系",
       "category": "个人档案",
       "date": "持续有效",
       "lead": "罗浩彬",
       "clearance": "PUBLIC RECORD",
-      "abstract": "邮箱 we3q@qq.com；手机 17820633889；GitHub @HKLHaoBin；X @HaoBin0536；微信 LH-Ben；B 站 b23.tv/bjbuMwH。欢迎交流开发与开源协作。",
+      "abstract": "期望 2027 届毕业后在深圳从事客户端、小程序或后端开发，到岗时间随时。邮箱 we3q@qq.com；手机 17820633889；GitHub @HKLHaoBin；X @HaoBin0536；微信 LH-Ben。",
       "findings": [
         "邮件通常是最快的联系方式。",
-        "GitHub 与 X 账号均为 @HKLHaoBin / @HaoBin0536。",
-        "微信与 B 站内容按公开口径展示。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-008",
-      "title": "求职方向",
-      "en": "CAREER TARGET",
-      "department": "职业",
-      "category": "个人档案",
-      "date": "2027 届",
-      "lead": "软件开发",
-      "clearance": "PUBLIC RECORD",
-      "abstract": "期望在深圳从事软件开发，方向为客户端、微信小程序或后端；到岗时间随时，薪资面议。",
-      "findings": [
-        "期望城市：深圳；当前常驻广州。",
-        "求职材料：本档案站与 GitHub 公开项目。",
+        "求职材料：本档案终端与 GitHub 公开项目。",
         "关注能把产品从 0 做到上线的团队。"
       ],
       "source": "https://github.com/HKLHaoBin"
     },
     {
-      "id": "X-009",
+      "id": "X-007",
       "title": "OpenLess",
       "en": "OPENLESS",
       "department": "语音输入",
@@ -159,7 +125,7 @@
       "date": "2026.05 — 至今",
       "lead": "Android 作者 / 维护者",
       "clearance": "OPEN SOURCE",
-      "abstract": "全平台开源 AI 语音输入工具，上游 4,300+ Star。担任 Android 作者与维护者，累计 133 个 PR、99 个已合并。",
+      "abstract": "全平台开源 AI 语音输入工具，上游 4,300+ Star。担任 Android 作者与维护者，累计 133 个 PR、99 个已合并，主导 Android 端的现代化重构。",
       "findings": [
         "打通签名 APK、应用内更新与发布流水线。",
         "主导 WebView 到原生 Jetpack Compose 重构。",
@@ -168,24 +134,24 @@
       "source": "https://github.com/Open-Less/openless"
     },
     {
-      "id": "X-010",
+      "id": "X-008",
       "title": "LyricSphere",
       "en": "LYRICSPHERE",
       "department": "歌词系统",
       "category": "开源作品",
-      "date": "2025.09 — 至今",
+      "date": "2025.02 — 至今",
       "lead": "独立开发 / 维护者",
       "clearance": "OPEN SOURCE",
-      "abstract": "歌词管理与实时显示系统，39 Star，已发布 v10.0.0。支持 LRC / LYS / TTML / LQE 编辑转换、AI 翻译与实时同步播放。",
+      "abstract": "歌词管理与实时显示系统，39 Star，已发布 v10.0.0；前身为本地项目 Famyliam，经一年重写演进为全栈交付的公开版本。",
       "findings": [
         "FastAPI + 原生前端 + Android 模块，全栈交付。",
-        "多提供商 AI 翻译与时间戳自动对齐。",
-        "逐音节动画、字体渲染与自动备份轮换。"
+        "LRC / LYS / TTML / LQE 编辑转换与 AI 翻译。",
+        "逐音节动画、实时同步与自动备份轮换。"
       ],
       "source": "https://github.com/HKLHaoBin/LyricSphere"
     },
     {
-      "id": "X-011",
+      "id": "X-009",
       "title": "Hermes Android",
       "en": "HERMES ANDROID",
       "department": "Android 移植",
@@ -202,7 +168,24 @@
       "source": "https://github.com/HKLHaoBin/hermes-android"
     },
     {
-      "id": "X-012",
+      "id": "X-010",
+      "title": "绳网客户端",
+      "en": "INTERKNOT CLIENTS",
+      "department": "论坛应用",
+      "category": "开源作品",
+      "date": "2026.02 — 2026.07",
+      "lead": "独立作者",
+      "clearance": "OPEN SOURCE",
+      "abstract": "游戏交流论坛「绳网」的两代客户端：Flutter 跨平台版已上线 sw.tiwat.cn；随后以 Nuxt 4、Vue 3、Pinia 重写 Web 版并对接自建 Strapi v5，上线 interk.net。",
+      "findings": [
+        "Flutter 版同一代码库覆盖 Android、iOS 与桌面。",
+        "Nuxt 4 Web 版完成页面、状态与数据请求全链路。",
+        "两代实现均保留完整源码，作为跨端实践样本。"
+      ],
+      "source": "https://github.com/HKLHaoBin/InterKnot-Web"
+    },
+    {
+      "id": "X-011",
       "title": "Open Motion",
       "en": "OPEN MOTION",
       "department": "动效索引",
@@ -210,33 +193,16 @@
       "date": "2026.10 — 2026.11",
       "lead": "独立作者",
       "clearance": "OPEN SOURCE",
-      "abstract": "以 GitHub Discussions 为内容源的开源动效参考索引，把发现、提交与发布做成可追溯的社区闭环。",
+      "abstract": "以 GitHub Discussions 为内容源的开源动效参考索引，把发现、提交与发布做成可追溯的社区闭环，6 Star。",
       "findings": [
         "原生 JavaScript 前端与 Cloudflare Workers API。",
         "GitHub OAuth 登录与服务端代理发布。",
-        "6 Star，探索、提交与关于页面完整可用。"
+        "探索、提交与关于页面完整可用。"
       ],
       "source": "https://github.com/HKLHaoBin/open-motion"
     },
     {
-      "id": "X-013",
-      "title": "绳网 Web",
-      "en": "INTERKNOT WEB",
-      "department": "Web 前端",
-      "category": "开源作品",
-      "date": "2026.05 — 2026.07",
-      "lead": "前端开发",
-      "clearance": "OPEN SOURCE",
-      "abstract": "独立网页前端，使用 Nuxt 4、Vue 3、TypeScript 与 Pinia 从零构建，对接自建 Strapi v5 后端，已上线 interk.net。",
-      "findings": [
-        "完成页面、状态管理、数据请求与风格还原。",
-        "Nuxt 4 前端与 Strapi RESTful API 联调。",
-        "仓库已标注停止维护，保留完整实现记录。"
-      ],
-      "source": "https://github.com/HKLHaoBin/InterKnot-Web"
-    },
-    {
-      "id": "X-014",
+      "id": "X-012",
       "title": "听感均衡",
       "en": "HEARING EQ",
       "department": "音频工具",
@@ -253,15 +219,15 @@
       "source": "https://github.com/HKLHaoBin/hearing-eq"
     },
     {
-      "id": "X-015",
+      "id": "X-013",
       "title": "千音谱司",
       "en": "QINYIN SCORE STEWARD",
       "department": "曲谱工具",
-      "category": "开源作品",
+      "category": "工程实践",
       "date": "2025.06 — 2026.01",
       "lead": "独立作者",
       "clearance": "OPEN SOURCE",
-      "abstract": "管理《原神》风物之诗琴曲谱的工具：曲谱码管理、完成率记录、收藏与批量查询，支持局域网手机访问与 exe 打包。",
+      "abstract": "管理《原神》风物之诗琴曲谱的桌面工具：曲谱码管理、完成率记录、收藏与批量查询，支持局域网手机访问与 exe 打包。",
       "findings": [
         "剪贴板自动监控曲谱码与批量查询。",
         "多随机池独立管理与实时同步。",
@@ -270,126 +236,24 @@
       "source": "https://github.com/HKLHaoBin/Qinyin-Score-Steward"
     },
     {
-      "id": "X-016",
-      "title": "绳网 Flutter",
-      "en": "YINENGBEI INTER KNOT",
-      "department": "跨平台 App",
-      "category": "开源作品",
-      "date": "2026.02 — 2026.05",
-      "lead": "独立作者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "基于 Flutter 的跨平台游戏交流论坛，同一代码库覆盖 Android、iOS 与桌面端，已上线 sw.tiwat.cn。",
-      "findings": [
-        "Dart 代码约 72 万字节，多端一致体验。",
-        "从零完成全端开发与发布。",
-        "作为 Flutter 跨平台实践样本保留。"
-      ],
-      "source": "https://github.com/HKLHaoBin/yinengbei-inter-knot"
-    },
-    {
-      "id": "X-017",
-      "title": "路由守卫",
-      "en": "ROUTE GUARD",
+      "id": "X-014",
+      "title": "Agent 守卫插件",
+      "en": "AGENT GUARD PLUGINS",
       "department": "Agent 插件",
       "category": "工程实践",
-      "date": "2026.12",
+      "date": "2026.10 — 2026.12",
       "lead": "独立作者",
       "clearance": "OPEN SOURCE",
-      "abstract": "Hermes Agent 用户插件：模型 fallback 之后，把会话的持久路由修复回配置的主路由，不修改核心、不直写数据库。",
+      "abstract": "两个配套的守卫插件：route-guard 在模型 fallback 后把持久路由修复回主路由；claude-context-guard 提供上下文窗口守卫与工程实践参考。",
       "findings": [
         "五个 hook 覆盖会话打开、结束与重置。",
-        "有界重试窗口与读回校验，面向竞态 fail-open。",
-        "MIT 许可，可通过插件校验与诊断命令验证。"
+        "有界重试与读回校验，面向竞态 fail-open。",
+        "沉淀 hooks、Skills 与离线 fixtures 参考实现。"
       ],
       "source": "https://github.com/HKLHaoBin/route-guard"
     },
     {
-      "id": "X-018",
-      "title": "上下文守卫",
-      "en": "CLAUDE CONTEXT GUARD",
-      "department": "Agent 工程",
-      "category": "工程实践",
-      "date": "2026.10",
-      "lead": "独立作者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "Claude Code 上下文窗口守卫与工程实践参考实现：hooks、Skills、Goal 插件与诊断方法论。",
-      "findings": [
-        "覆盖提交前、压缩前与压缩后三类钩子。",
-        "沉淀三个可复用 Skill 与离线 fixtures。",
-        "明确 fail-open 边界与隐私红线。"
-      ],
-      "source": "https://github.com/HKLHaoBin/claude-context-guard"
-    },
-    {
-      "id": "X-019",
-      "title": "账号库存 CLI",
-      "en": "ACCOUNT INVENTORY CLI",
-      "department": "效率工具",
-      "category": "工程实践",
-      "date": "2026.05 — 2026.06",
-      "lead": "独立作者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "账号库存管理命令行工具：录入、FIFO 出库、自动复制剪贴板、查重与查找；后扩展 Web 一体模式，是「账栈」的前身。",
-      "findings": [
-        "Python 3.10+、SQLite、FastAPI 与 Next.js 前端。",
-        "GitHub Actions 自动递增版本并发布 Windows exe。",
-        "批量粘贴、出库二次确认与多数据库注册表。"
-      ],
-      "source": "https://github.com/HKLHaoBin/account-inventory-cli"
-    },
-    {
-      "id": "X-020",
-      "title": "公式求值库",
-      "en": "TIANSHU FORMULA",
-      "department": "Rust 库",
-      "category": "工程实践",
-      "date": "2026.09 — 2026.12",
-      "lead": "维护者 / 上游贡献者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "Rust 公式求值库：词法分析、Pratt 优先级解析、AST、常量折叠与公式缓存；同时向上游天枢提交 23 个 PR、17 个已合并。",
-      "findings": [
-        "独立维护 tianshu-formula v1.0.0 与 46+ 测试。",
-        "Proptest、Criterion 基准与 CI 完整覆盖。",
-        "设计边界清晰：IEEE f64，除零与 NaN 返回错误。"
-      ],
-      "source": "https://github.com/tianshu48/tianshu-formula"
-    },
-    {
-      "id": "X-021",
-      "title": "混音工作台",
-      "en": "DJTRANSGAN MIX STUDIO",
-      "department": "研究工具化",
-      "category": "工程实践",
-      "date": "2026.08 — 2026.09",
-      "lead": "独立开发者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "在官方 DJtransGAN（ICASSP 2022 音乐混音研究）之上补充 FastAPI + Vue 混音工作台：上传两首歌、设置 cue、运行推理并试听。",
-      "findings": [
-        "本地复现论文代码并补推理补丁。",
-        "把研究代码封装为可交互的混音工作台。",
-        "MIT 许可，属于研究 / 学习型项目。"
-      ],
-      "source": "https://github.com/HKLHaoBin/DJtransGAN"
-    },
-    {
-      "id": "X-022",
-      "title": "歌词工具链",
-      "en": "LYRIC TOOLCHAIN",
-      "department": "格式工具",
-      "category": "工程实践",
-      "date": "2024.11 — 2026.05",
-      "lead": "独立作者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "围绕逐字歌词格式维护的一组小工具：TTML 转 LYS、QRC 转换修正、歌词顺序可视化编辑器、音节合并与 amll 导出修正。",
-      "findings": [
-        "多个工具以 GitHub Issues + Actions 自动化处理。",
-        "覆盖 TTML、LYS、QRC 与 Lyricify 生态。",
-        "自 2024 年延续至今，部分被社区使用。"
-      ],
-      "source": "https://github.com/HKLHaoBin/ttml_to_lys"
-    },
-    {
-      "id": "X-023",
+      "id": "X-015",
       "title": "Agent 技能包",
       "en": "AGENT SKILLS",
       "department": "Agent 工具",
@@ -397,17 +261,34 @@
       "date": "2026.09",
       "lead": "独立作者",
       "clearance": "OPEN SOURCE",
-      "abstract": "面向 Cursor Agent 的一组经验包：Termux / Android 排障、Windows Worker 接入与 Diátaxis 文档写作 Skill。",
+      "abstract": "面向 AI 编码代理的经验包：Termux / Android 排障、Windows Worker 接入与真实设备调度的可复用 Skill。",
       "findings": [
         "cursor-termux-skills：proot 修复与 Shizuku 经验。",
         "cursor-worker-onboarding：PowerShell 一键配置。",
-        "skill-diataxis：CC BY-SA 4.0 文档框架 Skill。"
+        "把踩坑过程固化为可安装、可验证的技能。"
       ],
       "source": "https://github.com/HKLHaoBin/cursor-termux-skills"
     },
     {
-      "id": "X-024",
-      "title": "自动任务编排",
+      "id": "X-016",
+      "title": "文档写作框架",
+      "en": "DIATAXIS SKILL",
+      "department": "文档工程",
+      "category": "工程实践",
+      "date": "2026.09",
+      "lead": "独立作者",
+      "clearance": "OPEN SOURCE",
+      "abstract": "基于 Diátaxis 方法论的文档写作 Skill：把教程、操作指南、参考与解释四类文档的边界写进 AI 的写作流程，CC BY-SA 4.0。",
+      "findings": [
+        "四象限判据决定文档类型与结构。",
+        "配套审阅清单与反例对照。",
+        "用于本人全部项目的文档产出。"
+      ],
+      "source": "https://github.com/HKLHaoBin/skill-diataxis"
+    },
+    {
+      "id": "X-017",
+      "title": "AutoTaskPlanner",
       "en": "AUTOTASKPLANNER",
       "department": "智能体编排",
       "category": "工程实践",
@@ -423,143 +304,109 @@
       "source": "https://github.com/jkh404/AutoTaskPlanner"
     },
     {
-      "id": "X-025",
+      "id": "X-018",
+      "title": "歌词工具链",
+      "en": "LYRIC TOOLCHAIN",
+      "department": "格式工具",
+      "category": "工程实践",
+      "date": "2024.11 — 2026.05",
+      "lead": "独立作者",
+      "clearance": "OPEN SOURCE",
+      "abstract": "围绕逐字歌词格式维护的一组小工具：TTML 转 LYS、歌词顺序可视化编辑器、音节合并与 amll 导出修正，多数以 Issues + Actions 自动化运转。",
+      "findings": [
+        "覆盖 TTML、LYS、QRC 与 Lyricify 生态。",
+        "自 2024 年延续至今，部分被社区使用。",
+        "为 LyricSphere 的多格式能力打底。"
+      ],
+      "source": "https://github.com/HKLHaoBin/ttml_to_lys"
+    },
+    {
+      "id": "X-019",
       "title": "奇迹智能英语",
       "en": "MIRACLE ENGLISH",
       "department": "实习项目",
-      "category": "行业项目",
+      "category": "项目实践",
       "date": "2025.01 — 至今",
       "lead": "全栈维护者",
       "clearance": "RESTRICTED",
-      "abstract": "面向英语单词记忆的微信小程序 + 云同步后端 + 管理后台，已上线生产环境并持续迭代至 8.0.98。实习期间从 Android 版本移植而来。",
+      "abstract": "面向英语单词记忆的小程序产品：8 种学习模式、82 门内置课程，配套云同步、授权与管理后台；从 Android 版本移植而来，已上线生产并迭代至 8.0.98。",
       "findings": [
-        "8 种学习模式、82 门内置课程。",
-        "uni-app + Vue 3 小程序、FastAPI + PostgreSQL 后端。",
-        "闭源项目，仅展示名称与脱敏描述。"
+        "uni-app + Vue 3 小程序，分包与按需加载。",
+        "FastAPI + PostgreSQL + Redis 的同步与支付链路。",
+        "16 条竖屏教程视频与完整管理后台。闭源，仅展示脱敏描述。"
       ],
       "source": "https://github.com/HKLHaoBin"
     },
     {
-      "id": "X-026",
-      "title": "学习模式",
-      "en": "LEARNING MODES",
-      "department": "小程序端",
-      "category": "行业项目",
-      "date": "2025.01 — 至今",
-      "lead": "小程序端维护",
-      "clearance": "RESTRICTED",
-      "abstract": "奇迹智能英语小程序端的学习与交互实现：速记、听写、答题、自动阅读、智能复习、浏览、看中记英与测验八种模式。",
-      "findings": [
-        "分包加载、词库按需加载与发音回退。",
-        "Windows 微信听写保焦与三空格快捷键。",
-        "课程下载分页目录与备忘本恢复。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-027",
-      "title": "云同步与支付",
-      "en": "CLOUD SYNC & PAYMENT",
-      "department": "服务端",
-      "category": "行业项目",
-      "date": "2025.01 — 至今",
-      "lead": "后端维护",
-      "clearance": "RESTRICTED",
-      "abstract": "奇迹智能英语的账号、同步、授权与支付链路：微信 OpenID / JWT、按命名空间分片同步、正式版授权、季度订阅与财务对账。",
-      "findings": [
-        "FastAPI + SQLModel + PostgreSQL + Redis。",
-        "处理真实支付订单核验与生产缓存故障。",
-        "管理后台覆盖课程发布、用户授权与财务。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-028",
+      "id": "X-020",
       "title": "账栈",
-      "en": "ZHANGZHAN SAAS",
+      "en": "ZHANGZHAN",
       "department": "独立产品",
-      "category": "行业项目",
+      "category": "项目实践",
       "date": "2026.05 — 至今",
       "lead": "独立开发 / 负责人",
       "clearance": "RESTRICTED",
-      "abstract": "面向团队的多租户账号库存 SaaS：管理端与打手端协同完成账号录入、FIFO 出库、结款与委托协作，已上线 app.we3q.xyz。",
+      "abstract": "面向团队的多租户账号库存 SaaS：管理端与打手端协同完成录入、FIFO 出库、结款与委托协作，已上线 app.we3q.xyz，迭代至 v0.11.1。前身为开源的账号库存 CLI。",
       "findings": [
         "FastAPI + PostgreSQL + Next.js 16 + React 19。",
-        "178 次提交，迭代至 v0.11.1。",
-        "闭源商业产品，仅展示名称、截图与技术栈。"
+        "178 次提交；租户引导、计费与私密委托链接。",
+        "闭源商业产品，仅展示名称与技术栈。"
       ],
       "source": "https://github.com/HKLHaoBin/zhang-zhan"
     },
     {
-      "id": "X-029",
-      "title": "多租户架构",
-      "en": "MULTI TENANT DESIGN",
-      "department": "独立产品",
-      "category": "行业项目",
-      "date": "2026.05 — 至今",
-      "lead": "架构与实现",
-      "clearance": "RESTRICTED",
-      "abstract": "账栈从开源 CLI 演进为多租户产品的工程实践：租户注册与引导、登录会话与权限、计费定价、公告激活与公网分享链接。",
-      "findings": [
-        "Docker Compose 部署，PyInstaller 双发布包。",
-        "打手结款聚合、锁定、二次确认与售后扣分。",
-        "委托支持私密链接与广播两种模式。"
-      ],
-      "source": "https://github.com/HKLHaoBin/zhang-zhan"
-    },
-    {
-      "id": "X-030",
-      "title": "千星棋域",
-      "en": "QIANXING SANDBOX",
-      "department": "玩法协作",
-      "category": "行业项目",
-      "date": "2026.09 — 2026.10",
-      "lead": "独立作者 / 协作发起人",
-      "clearance": "RESTRICTED",
-      "abstract": "《原神》千星沙箱玩法开发协作体系：让 AI 先列全量原件与节点图，再逐张写伪代码并分工，沉淀玩法文档与模拟器工作流。",
-      "findings": [
-        "设计原件清单 → 节点图五要素 → 伪代码 → 分工。",
-        "Lua 客户端脚本、GIA 资产与 Cursor Skills 协作。",
-        "公开 qianxing-sandbox 供协作者复用。"
-      ],
-      "source": "https://github.com/HKLHaoBin/qianxing-sandbox"
-    },
-    {
-      "id": "X-031",
+      "id": "X-021",
       "title": "天枢",
-      "en": "TIANSHU WORKBENCH",
+      "en": "TIANSHU",
       "department": "游戏数值",
-      "category": "行业项目",
+      "category": "项目实践",
       "date": "2026.09 — 2026.12",
       "lead": "上游贡献者",
       "clearance": "RESTRICTED",
-      "abstract": "本地游戏数值工作台，围绕主体、属性、管道、时间与资源构建节点图。向上游提交 23 个 PR、17 个已合并，并维护公式库。",
+      "abstract": "本地游戏数值工作台的节点图系统：围绕主体、属性、管道、时间与资源建模。向上游提交 23 个 PR、17 个已合并，并独立维护配套的 Rust 公式求值库 tianshu-formula。",
       "findings": [
-        "公式库 46+ 测试与完整 CI。",
-        "覆盖主仓库功能、修复与 Agent 相关改动。",
+        "公式库 v1.0.0：Pratt 解析、常量折叠与缓存。",
+        "46+ 测试、Proptest 与 Criterion 基准。",
         "主仓库私有，公开佐证为 tianshu-formula。"
       ],
       "source": "https://github.com/tianshu48/tianshu-formula"
     },
     {
-      "id": "X-032",
-      "title": "课程交付",
-      "en": "COURSE DELIVERY",
-      "department": "内容与教程",
-      "category": "行业项目",
-      "date": "2025 — 2026",
-      "lead": "内容与教程",
+      "id": "X-022",
+      "title": "千星棋域",
+      "en": "QIANXING SANDBOX",
+      "department": "玩法协作",
+      "category": "项目实践",
+      "date": "2026.09 — 2026.10",
+      "lead": "协作发起人",
       "clearance": "RESTRICTED",
-      "abstract": "奇迹智能英语的课程与教程交付：内置 82 门课程、课程发布后台，以及 16 条 1080×1920 功能教程视频。",
+      "abstract": "《原神》千星沙箱玩法开发协作体系：让 AI 先列全量原件与节点图，再逐张写伪代码并分工，沉淀玩法文档与模拟器工作流。",
       "findings": [
-        "覆盖课程发布、授权管理与财务对账后台。",
-        "交付 16 条竖屏功能教程视频。",
-        "生产版本从 8.0.88 迭代至 8.0.98。"
+        "原件清单 → 节点图五要素 → 伪代码 → 分工。",
+        "Lua 客户端脚本与 Cursor Skills 协作。",
+        "公开 qianxing-sandbox 供协作者复用。"
       ],
-      "source": "https://github.com/HKLHaoBin"
+      "source": "https://github.com/HKLHaoBin/qianxing-sandbox"
     },
     {
-      "id": "X-033",
+      "id": "X-023",
+      "title": "归属地查询",
+      "en": "SPARK PHONE QUERY",
+      "department": "大数据实践",
+      "category": "项目实践",
+      "date": "2026.09",
+      "lead": "独立作者",
+      "clearance": "OPEN SOURCE",
+      "abstract": "Spark 伪分布式集群（1 master + 2 worker）手机号归属地统计与查询页面，用于大数据课程实践。",
+      "findings": [
+        "Spark + Python 完成数据清洗与聚合。",
+        "查询页面展示归属地统计结果。",
+        "课程实践样本，代码开源。"
+      ],
+      "source": "https://github.com/HKLHaoBin/spark-phone-query"
+    },
+    {
+      "id": "X-024",
       "title": "QuadWit Arena",
       "en": "QUADWIT ARENA",
       "department": "AI 对弈研究",
@@ -576,7 +423,24 @@
       "source": "https://github.com/HKLHaoBin"
     },
     {
-      "id": "X-034",
+      "id": "X-025",
+      "title": "配队模拟",
+      "en": "TEAM SIM STUDY",
+      "department": "模拟研究",
+      "category": "研究记录",
+      "date": "2026",
+      "lead": "研究 / 修复",
+      "clearance": "RESTRICTED",
+      "abstract": "基于上游模拟器的星穹铁道配队模拟研究：五组配队配速、操作与伤害模拟，完成 4,444 次有限模型搜索与 74 项测试、461 项子测试。",
+      "findings": [
+        "验证配速与操作序列的收益边界。",
+        "阅读大型上游项目并完成本地修复。",
+        "研究型工作区，不作为主要作品展示。"
+      ],
+      "source": "https://github.com/HKLHaoBin"
+    },
+    {
+      "id": "X-026",
       "title": "小说构建系统",
       "en": "NOVEL WORKFLOW",
       "department": "多 Agent 协作",
@@ -586,99 +450,31 @@
       "clearance": "OPEN SOURCE",
       "abstract": "AI 驱动小说生成系统的上游贡献：Designer / Planner / Writer / Auditor / Polisher 多 Agent 协作，提交 17 个 PR、12 个已合并。",
       "findings": [
-        "覆盖后端状态事件、API 日志与前端创作画布。",
+        "覆盖后端状态事件、API 日志与创作画布。",
         "修复 Windows UTF-8 兼容与画布缩放。",
         "上游 dawn-shuttle/novel 公开。"
       ],
       "source": "https://github.com/dawn-shuttle/novel"
     },
     {
-      "id": "X-035",
-      "title": "阿哈配队模拟",
-      "en": "AHA SIM",
-      "department": "模拟研究",
+      "id": "X-027",
+      "title": "混音工作台",
+      "en": "DJTRANSGAN STUDIO",
+      "department": "研究工具化",
       "category": "研究记录",
-      "date": "2026",
-      "lead": "研究 / 修复",
-      "clearance": "RESTRICTED",
-      "abstract": "基于上游模拟器的星穹铁道配队模拟研究：五组配队配速、操作与伤害模拟，完成 4,444 次有限模型搜索与 74 项测试。",
-      "findings": [
-        "461 项子测试通过，验证配速与操作序列。",
-        "阅读大型上游项目并完成本地修复。",
-        "研究型工作区，不作为主要作品展示。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-036",
-      "title": "法米利亚姆",
-      "en": "FAMYLIAM EVERYWHERE",
-      "department": "音乐与歌词",
-      "category": "研究记录",
-      "date": "2025.02 — 2026.07",
-      "lead": "独立作者",
-      "clearance": "RESTRICTED",
-      "abstract": "LyricSphere 的前身：本地音乐与歌词管理系统，支持歌曲 / 专辑 / 歌词 CRUD、LYS 解析、TTML → LYS 转换与 AI 翻译。",
-      "findings": [
-        "Flask + 原生前端，约 105 个文件。",
-        "后续演进为公开的 LyricSphere。",
-        "保留完整早期实现与设计脉络。"
-      ],
-      "source": "https://github.com/HKLHaoBin/LyricSphere"
-    },
-    {
-      "id": "X-037",
-      "title": "歌词格式研究",
-      "en": "LYRIC FORMAT STUDY",
-      "department": "格式研究",
-      "category": "研究记录",
-      "date": "2024.11 — 2026.05",
-      "lead": "独立作者",
+      "date": "2026.08 — 2026.09",
+      "lead": "独立开发者",
       "clearance": "OPEN SOURCE",
-      "abstract": "对逐字歌词格式的长期整理：TTML、LYS、QRC 与 Lyricify Syllable 的转换规则、导出纠错与批量处理脚本。",
+      "abstract": "在官方 DJtransGAN（ICASSP 2022 音乐混音研究）之上补充 FastAPI + Vue 混音工作台：上传两首歌、设置 cue、运行推理并试听。",
       "findings": [
-        "多个开源仓库与 GitHub Actions 自动化。",
-        "为 LyricSphere 的多格式能力打底。",
-        "覆盖顺序编辑、音节合并与格式修正。"
+        "本地复现论文代码并补推理补丁。",
+        "把研究代码封装为可交互的工作台。",
+        "MIT 许可，属于研究 / 学习型项目。"
       ],
-      "source": "https://github.com/HKLHaoBin/Graphically-edit-song-lyric-order"
+      "source": "https://github.com/HKLHaoBin/DJtransGAN"
     },
     {
-      "id": "X-038",
-      "title": "手机号归属地",
-      "en": "SPARK PHONE QUERY",
-      "department": "大数据实践",
-      "category": "研究记录",
-      "date": "2026.09",
-      "lead": "独立作者",
-      "clearance": "OPEN SOURCE",
-      "abstract": "Spark 伪分布式集群（1 master + 2 worker）手机号归属地统计与查询页面，用于大数据课程实践。",
-      "findings": [
-        "Spark + Python 完成数据清洗与聚合。",
-        "提供查询页面展示归属地统计结果。",
-        "课程实践样本，代码开源。"
-      ],
-      "source": "https://github.com/HKLHaoBin/spark-phone-query"
-    },
-    {
-      "id": "X-039",
-      "title": "社区贡献",
-      "en": "COMMUNITY CONTRIBUTIONS",
-      "department": "开源社区",
-      "category": "研究记录",
-      "date": "2024 — 至今",
-      "lead": "开源贡献者",
-      "clearance": "PUBLIC RECORD",
-      "abstract": "跨仓库贡献记录：全账号 313 个 PR、220 个已合并，374 个 Issue；覆盖语音输入、歌词生态、游戏数值工具与 AI Agent 工具链。",
-      "findings": [
-        "OpenLess 133 PR / 99 merged，80 Issue。",
-        "tianshu 23/17、novel 17/12、AutoTaskPlanner 9/9。",
-        "另参与 amll 歌词生态与 Hermes Agent 讨论。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-040",
+      "id": "X-028",
       "title": "档案终端",
       "en": "THIS ARCHIVE",
       "department": "站点说明",
@@ -686,10 +482,10 @@
       "date": "2026.12",
       "lead": "设计与实现",
       "clearance": "PUBLIC RECORD",
-      "abstract": "你正在阅读的个人档案终端：基于开源三维档案界面改造，把内容替换为罗浩彬的履历与项目记录，保持克制的字数与终端质感。",
+      "abstract": "你正在阅读的个人档案终端：基于开源三维档案界面改造，28 份档案各对应一个完整的项目或经历，无重复叙述，保持克制的字数与终端质感。",
       "findings": [
-        "五列循环档案阵列、抽取解密与 360° 模型查看。",
-        "40 份档案分为个人、开源、工程、行业与研究五类。",
+        "五列档案阵列、抽取解密与 360° 模型查看。",
+        "个人、开源、工程、项目与研究五类。",
         "内容与导出文本同源，支持检索、收藏与离线访问。"
       ],
       "source": "https://github.com/HKLHaoBin/RhineLabUI"

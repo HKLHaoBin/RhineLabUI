@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-018 / 上下文守卫
-CLAUDE CONTEXT GUARD
+FILE X-018 / 歌词工具链
+LYRIC TOOLCHAIN
 
-领域：Agent 工程
-时间：2026.10
+领域：格式工具
+时间：2024.11 — 2026.05
 角色：独立作者
 访问范围：OPEN SOURCE
 
-Claude Code 上下文窗口守卫与工程实践参考实现：hooks、Skills、Goal 插件与诊断方法论。
+围绕逐字歌词格式维护的一组小工具：TTML 转 LYS、歌词顺序可视化编辑器、音节合并与 amll 导出修正，多数以 Issues + Actions 自动化运转。
 
 要点记录
-1. 覆盖提交前、压缩前与压缩后三类钩子。
-2. 沉淀三个可复用 Skill 与离线 fixtures。
-3. 明确 fail-open 边界与隐私红线。
+1. 覆盖 TTML、LYS、QRC 与 Lyricify 生态。
+2. 自 2024 年延续至今，部分被社区使用。
+3. 为 LyricSphere 的多格式能力打底。
 
-延伸参考：https://github.com/HKLHaoBin/claude-context-guard
+延伸参考：https://github.com/HKLHaoBin/ttml_to_lys
 本文为个人履历与项目记录的精简条目。

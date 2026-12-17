@@ -38,7 +38,7 @@ export function validateContent(content) {
     errors.push("categories 与 columns 必须包含相同的五个分类（顺序可以不同）");
   }
   const records = Array.isArray(content.records) ? content.records : [];
-  if (records.length !== 40) errors.push("records：当前阵列要求四十份档案");
+  if (records.length < 25) errors.push("records：至少需要二十五份档案");
   const ids = new Set();
   records.forEach((record, index) => {
     const label = `records[${index}]`;
@@ -71,8 +71,9 @@ export function validateContent(content) {
     }
   });
   for (const name of columns) {
-    if (records.filter((record) => record?.category === name).length !== 8) {
-      errors.push(`分类“${name}”：当前阵列要求八份档案`);
+    const own = records.filter((record) => record?.category === name).length;
+    if (own < 5 || own > 8) {
+      errors.push(`分类“${name}”：需要五到八份档案`);
     }
   }
   if (errors.length)

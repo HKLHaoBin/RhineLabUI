@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-023 / Agent 技能包
-AGENT SKILLS
+FILE X-023 / 归属地查询
+SPARK PHONE QUERY
 
-领域：Agent 工具
+领域：大数据实践
 时间：2026.09
 角色：独立作者
 访问范围：OPEN SOURCE
 
-面向 Cursor Agent 的一组经验包：Termux / Android 排障、Windows Worker 接入与 Diátaxis 文档写作 Skill。
+Spark 伪分布式集群（1 master + 2 worker）手机号归属地统计与查询页面，用于大数据课程实践。
 
 要点记录
-1. cursor-termux-skills：proot 修复与 Shizuku 经验。
-2. cursor-worker-onboarding：PowerShell 一键配置。
-3. skill-diataxis：CC BY-SA 4.0 文档框架 Skill。
+1. Spark + Python 完成数据清洗与聚合。
+2. 查询页面展示归属地统计结果。
+3. 课程实践样本，代码开源。
 
-延伸参考：https://github.com/HKLHaoBin/cursor-termux-skills
+延伸参考：https://github.com/HKLHaoBin/spark-phone-query
 本文为个人履历与项目记录的精简条目。

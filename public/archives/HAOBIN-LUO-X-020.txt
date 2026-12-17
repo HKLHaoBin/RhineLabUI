@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-020 / 公式求值库
-TIANSHU FORMULA
+FILE X-020 / 账栈
+ZHANGZHAN
 
-领域：Rust 库
-时间：2026.09 — 2026.12
-角色：维护者 / 上游贡献者
-访问范围：OPEN SOURCE
+领域：独立产品
+时间：2026.05 — 至今
+角色：独立开发 / 负责人
+访问范围：RESTRICTED
 
-Rust 公式求值库：词法分析、Pratt 优先级解析、AST、常量折叠与公式缓存；同时向上游天枢提交 23 个 PR、17 个已合并。
+面向团队的多租户账号库存 SaaS：管理端与打手端协同完成录入、FIFO 出库、结款与委托协作，已上线 app.we3q.xyz，迭代至 v0.11.1。前身为开源的账号库存 CLI。
 
 要点记录
-1. 独立维护 tianshu-formula v1.0.0 与 46+ 测试。
-2. Proptest、Criterion 基准与 CI 完整覆盖。
-3. 设计边界清晰：IEEE f64，除零与 NaN 返回错误。
+1. FastAPI + PostgreSQL + Next.js 16 + React 19。
+2. 178 次提交；租户引导、计费与私密委托链接。
+3. 闭源商业产品，仅展示名称与技术栈。
 
-延伸参考：https://github.com/tianshu48/tianshu-formula
+延伸参考：https://github.com/HKLHaoBin/zhang-zhan
 本文为个人履历与项目记录的精简条目。

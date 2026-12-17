@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-014 / 听感均衡
-HEARING EQ
+FILE X-014 / Agent 守卫插件
+AGENT GUARD PLUGINS
 
-领域：音频工具
-时间：2026.09
+领域：Agent 插件
+时间：2026.10 — 2026.12
 角色：独立作者
 访问范围：OPEN SOURCE
 
-浏览器内纯音测听工具，按相对听阈生成四段参数 EQ 建议；单页、无后端，数据不出设备。
+两个配套的守卫插件：route-guard 在模型 fallback 后把持久路由修复回主路由；claude-context-guard 提供上下文窗口守卫与工程实践参考。
 
 要点记录
-1. 简化 Hughson–Westlake 阶梯测听流程。
-2. ISO 226 等响加权与半增益补偿。
-3. 前置衰减防削波，结果可一键复制。
+1. 五个 hook 覆盖会话打开、结束与重置。
+2. 有界重试与读回校验，面向竞态 fail-open。
+3. 沉淀 hooks、Skills 与离线 fixtures 参考实现。
 
-延伸参考：https://github.com/HKLHaoBin/hearing-eq
+延伸参考：https://github.com/HKLHaoBin/route-guard
 本文为个人履历与项目记录的精简条目。

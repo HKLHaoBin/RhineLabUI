@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-024 / 自动任务编排
-AUTOTASKPLANNER
+FILE X-024 / QuadWit Arena
+QUADWIT ARENA
 
-领域：智能体编排
-时间：2025.08 — 2026
-角色：上游贡献者
-访问范围：OPEN SOURCE
+领域：AI 对弈研究
+时间：2026.10
+角色：独立开发者
+访问范围：RESTRICTED
 
-智能体自动编排工具的前端与交互贡献：9 个 PR 全部合并，覆盖暗色主题持久化、流式聊天、多代理切换与启动脚本。
+QuadWit Arena 6×6 边匹配挑战的 AI 玩家研究：搜索、评分与天梯实验，9 轮迭代全部 6 关通过，总战绩 12 胜 1 负 2 平。
 
 要点记录
-1. 9/9 合并，覆盖前端交互与配置链路。
-2. EventSource 流式聊天与断开连接管理。
-3. 智能体状态显示与发送状态修复。
+1. 受监督对局：join → 单局 → 复盘 → review.json。
+2. 平均 Judge 110、零跳过，46 个测试通过。
+3. 私有研究项目，仅作脱敏描述。
 
-延伸参考：https://github.com/jkh404/AutoTaskPlanner
+延伸参考：https://github.com/HKLHaoBin
 本文为个人履历与项目记录的精简条目。

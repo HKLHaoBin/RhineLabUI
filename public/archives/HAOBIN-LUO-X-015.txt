@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-015 / 千音谱司
-QINYIN SCORE STEWARD
+FILE X-015 / Agent 技能包
+AGENT SKILLS
 
-领域：曲谱工具
-时间：2025.06 — 2026.01
+领域：Agent 工具
+时间：2026.09
 角色：独立作者
 访问范围：OPEN SOURCE
 
-管理《原神》风物之诗琴曲谱的工具：曲谱码管理、完成率记录、收藏与批量查询，支持局域网手机访问与 exe 打包。
+面向 AI 编码代理的经验包：Termux / Android 排障、Windows Worker 接入与真实设备调度的可复用 Skill。
 
 要点记录
-1. 剪贴板自动监控曲谱码与批量查询。
-2. 多随机池独立管理与实时同步。
-3. Flask + Socket.IO + SQLite 自动备份。
+1. cursor-termux-skills：proot 修复与 Shizuku 经验。
+2. cursor-worker-onboarding：PowerShell 一键配置。
+3. 把踩坑过程固化为可安装、可验证的技能。
 
-延伸参考：https://github.com/HKLHaoBin/Qinyin-Score-Steward
+延伸参考：https://github.com/HKLHaoBin/cursor-termux-skills
 本文为个人履历与项目记录的精简条目。

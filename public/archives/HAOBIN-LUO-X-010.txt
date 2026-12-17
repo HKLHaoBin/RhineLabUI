@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-010 / LyricSphere
-LYRICSPHERE
+FILE X-010 / 绳网客户端
+INTERKNOT CLIENTS
 
-领域：歌词系统
-时间：2025.09 — 至今
-角色：独立开发 / 维护者
+领域：论坛应用
+时间：2026.02 — 2026.07
+角色：独立作者
 访问范围：OPEN SOURCE
 
-歌词管理与实时显示系统，39 Star，已发布 v10.0.0。支持 LRC / LYS / TTML / LQE 编辑转换、AI 翻译与实时同步播放。
+游戏交流论坛「绳网」的两代客户端：Flutter 跨平台版已上线 sw.tiwat.cn；随后以 Nuxt 4、Vue 3、Pinia 重写 Web 版并对接自建 Strapi v5，上线 interk.net。
 
 要点记录
-1. FastAPI + 原生前端 + Android 模块，全栈交付。
-2. 多提供商 AI 翻译与时间戳自动对齐。
-3. 逐音节动画、字体渲染与自动备份轮换。
+1. Flutter 版同一代码库覆盖 Android、iOS 与桌面。
+2. Nuxt 4 Web 版完成页面、状态与数据请求全链路。
+3. 两代实现均保留完整源码，作为跨端实践样本。
 
-延伸参考：https://github.com/HKLHaoBin/LyricSphere
+延伸参考：https://github.com/HKLHaoBin/InterKnot-Web
 本文为个人履历与项目记录的精简条目。

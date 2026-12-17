@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-013 / 绳网 Web
-INTERKNOT WEB
+FILE X-013 / 千音谱司
+QINYIN SCORE STEWARD
 
-领域：Web 前端
-时间：2026.05 — 2026.07
-角色：前端开发
+领域：曲谱工具
+时间：2025.06 — 2026.01
+角色：独立作者
 访问范围：OPEN SOURCE
 
-独立网页前端，使用 Nuxt 4、Vue 3、TypeScript 与 Pinia 从零构建，对接自建 Strapi v5 后端，已上线 interk.net。
+管理《原神》风物之诗琴曲谱的桌面工具：曲谱码管理、完成率记录、收藏与批量查询，支持局域网手机访问与 exe 打包。
 
 要点记录
-1. 完成页面、状态管理、数据请求与风格还原。
-2. Nuxt 4 前端与 Strapi RESTful API 联调。
-3. 仓库已标注停止维护，保留完整实现记录。
+1. 剪贴板自动监控曲谱码与批量查询。
+2. 多随机池独立管理与实时同步。
+3. Flask + Socket.IO + SQLite 自动备份。
 
-延伸参考：https://github.com/HKLHaoBin/InterKnot-Web
+延伸参考：https://github.com/HKLHaoBin/Qinyin-Score-Steward
 本文为个人履历与项目记录的精简条目。

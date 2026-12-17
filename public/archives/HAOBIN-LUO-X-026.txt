@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-026 / 学习模式
-LEARNING MODES
+FILE X-026 / 小说构建系统
+NOVEL WORKFLOW
 
-领域：小程序端
-时间：2025.01 — 至今
-角色：小程序端维护
-访问范围：RESTRICTED
+领域：多 Agent 协作
+时间：2026.03 — 2026.05
+角色：上游贡献者
+访问范围：OPEN SOURCE
 
-奇迹智能英语小程序端的学习与交互实现：速记、听写、答题、自动阅读、智能复习、浏览、看中记英与测验八种模式。
+AI 驱动小说生成系统的上游贡献：Designer / Planner / Writer / Auditor / Polisher 多 Agent 协作，提交 17 个 PR、12 个已合并。
 
 要点记录
-1. 分包加载、词库按需加载与发音回退。
-2. Windows 微信听写保焦与三空格快捷键。
-3. 课程下载分页目录与备忘本恢复。
+1. 覆盖后端状态事件、API 日志与创作画布。
+2. 修复 Windows UTF-8 兼容与画布缩放。
+3. 上游 dawn-shuttle/novel 公开。
 
-延伸参考：https://github.com/HKLHaoBin
+延伸参考：https://github.com/dawn-shuttle/novel
 本文为个人履历与项目记录的精简条目。

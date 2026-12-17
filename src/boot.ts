@@ -1,5 +1,5 @@
 import { bootMotion } from "./boot-motion";
-import { bootMarkContour } from "./brand";
+import { bootMarkContours } from "./brand";
 import { themeAmount } from "./theme-ui";
 import { BootLettering } from "./boot-lettering";
 
@@ -13,7 +13,7 @@ const arc = (r: number, start: number, sweep: number, x = 960, y = 540) => {
 
 export class BootSequence {
   private nodes: Map<string, HTMLElement> = new Map();
-  private contour: SVGPathElement;
+  private contours: SVGPathElement[];
   private letters: SVGTextElement;
   private brandLines: HTMLElement[];
   private scanPaths: SVGPathElement[];
@@ -47,9 +47,11 @@ export class BootSequence {
       ".boot-white",
     ].forEach((s) => this.nodes.set(s, stage.querySelector<HTMLElement>(s)!));
     const mark = stage.querySelector<SVGSVGElement>(".boot-logo svg")!;
-    this.contour = mark.querySelector("path")!;
-    this.contour.setAttribute("d", bootMarkContour);
-    this.contour.setAttribute("pathLength", "1");
+    this.contours = Array.from(mark.querySelectorAll("path"));
+    this.contours.forEach((path, i) => {
+      path.setAttribute("d", bootMarkContours[i]);
+      path.setAttribute("pathLength", "1");
+    });
     this.letters = mark.querySelector("text")!;
     this.letters.setAttribute("text-anchor", "start");
     this.letters.setAttribute("x", "20");
@@ -121,9 +123,14 @@ export class BootSequence {
     this.opacity(".boot-logo", s.logoOpacity);
     this.el(".boot-logo").style.transform =
       `translate(${s.logo.offsetX}px, 1px)`;
-    this.contour.style.strokeDasharray = `${s.logo.length} ${1 - s.logo.length}`;
-    this.contour.style.strokeDashoffset = String(-s.logo.start);
-    this.contour.setAttribute("stroke-width", String(s.logo.strokeWidth));
+    this.contours.forEach((contour, i) => {
+      contour.style.strokeDasharray = `${s.logo.length} ${1 - s.logo.length}`;
+      contour.style.strokeDashoffset = String(-s.logo.start);
+      contour.setAttribute(
+        "stroke-width",
+        String(i === 0 ? s.logo.strokeWidth : s.logo.strokeWidth * 0.5),
+      );
+    });
     // Preserve the SVG text node once each revealed letter is in place. Replacing
     // it every frame invalidates glyph rasterization under the moving HUD.
     if (this.letters.textContent !== s.logoLetters)

@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-028 / 账栈
-ZHANGZHAN SAAS
+FILE X-028 / 档案终端
+THIS ARCHIVE
 
-领域：独立产品
-时间：2026.05 — 至今
-角色：独立开发 / 负责人
-访问范围：RESTRICTED
+领域：站点说明
+时间：2026.12
+角色：设计与实现
+访问范围：PUBLIC RECORD
 
-面向团队的多租户账号库存 SaaS：管理端与打手端协同完成账号录入、FIFO 出库、结款与委托协作，已上线 app.we3q.xyz。
+你正在阅读的个人档案终端：基于开源三维档案界面改造，28 份档案各对应一个完整的项目或经历，无重复叙述，保持克制的字数与终端质感。
 
 要点记录
-1. FastAPI + PostgreSQL + Next.js 16 + React 19。
-2. 178 次提交，迭代至 v0.11.1。
-3. 闭源商业产品，仅展示名称、截图与技术栈。
+1. 五列档案阵列、抽取解密与 360° 模型查看。
+2. 个人、开源、工程、项目与研究五类。
+3. 内容与导出文本同源，支持检索、收藏与离线访问。
 
-延伸参考：https://github.com/HKLHaoBin/zhang-zhan
+延伸参考：https://github.com/HKLHaoBin/RhineLabUI
 本文为个人履历与项目记录的精简条目。

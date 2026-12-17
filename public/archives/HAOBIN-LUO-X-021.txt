@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-021 / 混音工作台
-DJTRANSGAN MIX STUDIO
+FILE X-021 / 天枢
+TIANSHU
 
-领域：研究工具化
-时间：2026.08 — 2026.09
-角色：独立开发者
-访问范围：OPEN SOURCE
+领域：游戏数值
+时间：2026.09 — 2026.12
+角色：上游贡献者
+访问范围：RESTRICTED
 
-在官方 DJtransGAN（ICASSP 2022 音乐混音研究）之上补充 FastAPI + Vue 混音工作台：上传两首歌、设置 cue、运行推理并试听。
+本地游戏数值工作台的节点图系统：围绕主体、属性、管道、时间与资源建模。向上游提交 23 个 PR、17 个已合并，并独立维护配套的 Rust 公式求值库 tianshu-formula。
 
 要点记录
-1. 本地复现论文代码并补推理补丁。
-2. 把研究代码封装为可交互的混音工作台。
-3. MIT 许可，属于研究 / 学习型项目。
+1. 公式库 v1.0.0：Pratt 解析、常量折叠与缓存。
+2. 46+ 测试、Proptest 与 Criterion 基准。
+3. 主仓库私有，公开佐证为 tianshu-formula。
 
-延伸参考：https://github.com/HKLHaoBin/DJtransGAN
+延伸参考：https://github.com/tianshu48/tianshu-formula
 本文为个人履历与项目记录的精简条目。

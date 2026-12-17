@@ -1,18 +1,18 @@
 ﻿HAOBIN LUO · PERSONAL ARCHIVE
-FILE X-012 / Open Motion
-OPEN MOTION
+FILE X-012 / 听感均衡
+HEARING EQ
 
-领域：动效索引
-时间：2026.10 — 2026.11
+领域：音频工具
+时间：2026.09
 角色：独立作者
 访问范围：OPEN SOURCE
 
-以 GitHub Discussions 为内容源的开源动效参考索引，把发现、提交与发布做成可追溯的社区闭环。
+浏览器内纯音测听工具，按相对听阈生成四段参数 EQ 建议；单页、无后端，数据不出设备。
 
 要点记录
-1. 原生 JavaScript 前端与 Cloudflare Workers API。
-2. GitHub OAuth 登录与服务端代理发布。
-3. 6 Star，探索、提交与关于页面完整可用。
+1. 简化 Hughson–Westlake 阶梯测听流程。
+2. ISO 226 等响加权与半增益补偿。
+3. 前置衰减防削波，结果可一键复制。
 
-延伸参考：https://github.com/HKLHaoBin/open-motion
+延伸参考：https://github.com/HKLHaoBin/hearing-eq
 本文为个人履历与项目记录的精简条目。
