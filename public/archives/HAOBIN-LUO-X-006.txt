@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-006 / 工作方法
+WORKING METHOD
+
+领域：方法
+时间：持续更新
+角色：工程习惯
+访问范围：PUBLIC RECORD
+
+用可验证的方式推进工作：先写测试、做真机验收、用 GitHub Actions 发版，再把踩过的坑沉淀成文档与工具。
+
+要点记录
+1. 以证据与回执确认完成，不把构建成功当作完成。
+2. 自动发版、签名门禁与容器内回归成为默认配置。
+3. 把经验整理为 Skills、插件与开源参考实现。
+
+延伸参考：https://github.com/HKLHaoBin
+本文为个人履历与项目记录的精简条目。

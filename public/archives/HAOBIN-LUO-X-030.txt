@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-030 / 千星棋域
+QIANXING SANDBOX
+
+领域：玩法协作
+时间：2026.09 — 2026.10
+角色：独立作者 / 协作发起人
+访问范围：RESTRICTED
+
+《原神》千星沙箱玩法开发协作体系：让 AI 先列全量原件与节点图，再逐张写伪代码并分工，沉淀玩法文档与模拟器工作流。
+
+要点记录
+1. 设计原件清单 → 节点图五要素 → 伪代码 → 分工。
+2. Lua 客户端脚本、GIA 资产与 Cursor Skills 协作。
+3. 公开 qianxing-sandbox 供协作者复用。
+
+延伸参考：https://github.com/HKLHaoBin/qianxing-sandbox
+本文为个人履历与项目记录的精简条目。

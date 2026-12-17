@@ -1,5 +1,5 @@
 {
-  "name": "rhine-lab-analysis-os",
+  "name": "haobin-luo-archive",
   "version": "1.0.0",
   "license": "MIT",
   "private": true,
@@ -29,4 +29,3 @@
     "vite": "^7.3.1"
   }
 }
-

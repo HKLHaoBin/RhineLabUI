@@ -218,7 +218,7 @@ try {
   await wait(1800);
   await click('[data-action="search"]');
   await wait(400);
-  await page.locator("#archive-search").fill("莱茵");
+  await page.locator("#archive-search").fill("罗浩彬");
   await wait(500);
   await shot("search");
   await page.keyboard.press("Escape");

@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-017 / 路由守卫
+ROUTE GUARD
+
+领域：Agent 插件
+时间：2026.12
+角色：独立作者
+访问范围：OPEN SOURCE
+
+Hermes Agent 用户插件：模型 fallback 之后，把会话的持久路由修复回配置的主路由，不修改核心、不直写数据库。
+
+要点记录
+1. 五个 hook 覆盖会话打开、结束与重置。
+2. 有界重试窗口与读回校验，面向竞态 fail-open。
+3. MIT 许可，可通过插件校验与诊断命令验证。
+
+延伸参考：https://github.com/HKLHaoBin/route-guard
+本文为个人履历与项目记录的精简条目。

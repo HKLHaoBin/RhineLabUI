@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-009 / OpenLess
+OPENLESS
+
+领域：语音输入
+时间：2026.05 — 至今
+角色：Android 作者 / 维护者
+访问范围：OPEN SOURCE
+
+全平台开源 AI 语音输入工具，上游 4,300+ Star。担任 Android 作者与维护者，累计 133 个 PR、99 个已合并。
+
+要点记录
+1. 打通签名 APK、应用内更新与发布流水线。
+2. 主导 WebView 到原生 Jetpack Compose 重构。
+3. 跨应用粘贴、小屏排版与离线风格市场。
+
+延伸参考：https://github.com/Open-Less/openless
+本文为个人履历与项目记录的精简条目。

@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-003 / 技能矩阵
+SKILL MATRIX
+
+领域：能力
+时间：持续更新
+角色：全栈 · 跨端
+访问范围：PUBLIC RECORD
+
+以 TypeScript 与 Python 为主力，覆盖 Android、微信小程序、Windows 桌面与 FastAPI 后端；兼修 Kotlin、Rust、Dart 与 Go。
+
+要点记录
+1. 客户端：Jetpack Compose、uni-app、Tauri 2、Flutter。
+2. 服务端：FastAPI、SQLAlchemy、PostgreSQL、Redis。
+3. 工程：GitHub Actions、Docker Compose、AI Agent 工具链。
+
+延伸参考：https://github.com/HKLHaoBin
+本文为个人履历与项目记录的精简条目。

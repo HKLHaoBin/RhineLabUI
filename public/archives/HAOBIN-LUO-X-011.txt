@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-011 / Hermes Android
+HERMES ANDROID
+
+领域：Android 移植
+时间：2026.11 — 至今
+角色：独立作者 / 维护者
+访问范围：OPEN SOURCE
+
+把 Hermes Agent 与 WebUI 移植到 Android 本地运行，不依赖电脑、Termux 或远程主机。仓库内 64 个 PR、53 个已合并。
+
+要点记录
+1. 签名 APK 门禁、固定证书校验与发布双工作流。
+2. 原生 Compose 聊天壳、会话管理与模型选择。
+3. 文件导入、内置终端与真机验收回执体系。
+
+延伸参考：https://github.com/HKLHaoBin/hermes-android
+本文为个人履历与项目记录的精简条目。

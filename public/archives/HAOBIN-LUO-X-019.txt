@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-019 / 账号库存 CLI
+ACCOUNT INVENTORY CLI
+
+领域：效率工具
+时间：2026.05 — 2026.06
+角色：独立作者
+访问范围：OPEN SOURCE
+
+账号库存管理命令行工具：录入、FIFO 出库、自动复制剪贴板、查重与查找；后扩展 Web 一体模式，是「账栈」的前身。
+
+要点记录
+1. Python 3.10+、SQLite、FastAPI 与 Next.js 前端。
+2. GitHub Actions 自动递增版本并发布 Windows exe。
+3. 批量粘贴、出库二次确认与多数据库注册表。
+
+延伸参考：https://github.com/HKLHaoBin/account-inventory-cli
+本文为个人履历与项目记录的精简条目。

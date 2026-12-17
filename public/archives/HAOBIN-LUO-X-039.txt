@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-039 / 社区贡献
+COMMUNITY CONTRIBUTIONS
+
+领域：开源社区
+时间：2024 — 至今
+角色：开源贡献者
+访问范围：PUBLIC RECORD
+
+跨仓库贡献记录：全账号 313 个 PR、220 个已合并，374 个 Issue；覆盖语音输入、歌词生态、游戏数值工具与 AI Agent 工具链。
+
+要点记录
+1. OpenLess 133 PR / 99 merged，80 Issue。
+2. tianshu 23/17、novel 17/12、AutoTaskPlanner 9/9。
+3. 另参与 amll 歌词生态与 Hermes Agent 讨论。
+
+延伸参考：https://github.com/HKLHaoBin
+本文为个人履历与项目记录的精简条目。

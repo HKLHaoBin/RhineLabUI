@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-013 / 绳网 Web
+INTERKNOT WEB
+
+领域：Web 前端
+时间：2026.05 — 2026.07
+角色：前端开发
+访问范围：OPEN SOURCE
+
+独立网页前端，使用 Nuxt 4、Vue 3、TypeScript 与 Pinia 从零构建，对接自建 Strapi v5 后端，已上线 interk.net。
+
+要点记录
+1. 完成页面、状态管理、数据请求与风格还原。
+2. Nuxt 4 前端与 Strapi RESTful API 联调。
+3. 仓库已标注停止维护，保留完整实现记录。
+
+延伸参考：https://github.com/HKLHaoBin/InterKnot-Web
+本文为个人履历与项目记录的精简条目。

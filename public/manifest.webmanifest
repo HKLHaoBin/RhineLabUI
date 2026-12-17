@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Rhine Lab · Analysis OS",
-  "short_name": "Rhine Lab",
-  "description": "莱茵生命交互式三维研究档案终端",
+  "name": "HAOBIN LUO · Analysis OS",
+  "short_name": "HAOBIN LUO",
+  "description": "罗浩彬的个人档案与项目展示终端",
   "lang": "zh-CN",
   "start_url": "./?source=pwa",
   "scope": "./",

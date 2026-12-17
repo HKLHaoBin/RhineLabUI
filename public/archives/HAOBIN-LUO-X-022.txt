@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-022 / 歌词工具链
+LYRIC TOOLCHAIN
+
+领域：格式工具
+时间：2024.11 — 2026.05
+角色：独立作者
+访问范围：OPEN SOURCE
+
+围绕逐字歌词格式维护的一组小工具：TTML 转 LYS、QRC 转换修正、歌词顺序可视化编辑器、音节合并与 amll 导出修正。
+
+要点记录
+1. 多个工具以 GitHub Issues + Actions 自动化处理。
+2. 覆盖 TTML、LYS、QRC 与 Lyricify 生态。
+3. 自 2024 年延续至今，部分被社区使用。
+
+延伸参考：https://github.com/HKLHaoBin/ttml_to_lys
+本文为个人履历与项目记录的精简条目。

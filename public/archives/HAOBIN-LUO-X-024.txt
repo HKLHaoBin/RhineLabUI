@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-024 / 自动任务编排
+AUTOTASKPLANNER
+
+领域：智能体编排
+时间：2025.08 — 2026
+角色：上游贡献者
+访问范围：OPEN SOURCE
+
+智能体自动编排工具的前端与交互贡献：9 个 PR 全部合并，覆盖暗色主题持久化、流式聊天、多代理切换与启动脚本。
+
+要点记录
+1. 9/9 合并，覆盖前端交互与配置链路。
+2. EventSource 流式聊天与断开连接管理。
+3. 智能体状态显示与发送状态修复。
+
+延伸参考：https://github.com/jkh404/AutoTaskPlanner
+本文为个人履历与项目记录的精简条目。

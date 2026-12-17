@@ -4,7 +4,7 @@ Novecento Sans Wide, designed by Jan Tonellato / Synthview Type Design.
 https://typography.synthview.com/novecento-sans-font-family.php
 
 Normal, DemiBold and Bold were used to draw the fixed English phrases in the
-opening and the fixed RHINE LAB corner heading.
+opening and the fixed HAOBIN LUO corner heading.
 The source repository contains pre-authored phrase graphics. A separately
 licensed local build may include the official MyFonts webfont kit and render
 these phrases using its original WOFF2 files. The kit is excluded from Git.
@@ -26,5 +26,5 @@ MyFonts / Monotype Font Software For Web Content EULA (v260616).
 https://www.myfonts.com/pages/license-agreement?id=eula_2267&eula_lang=eula_en
 The fonts are individually licensed to the website owner. Other users must
 obtain their own license; this project's MIT license does not cover them.
-Retain the original kit's RhineLabNovecento.css copyright and license notice.
+Retain the original kit's stylesheet copyright and license notice.
 Webfont rights are limited by the owner's license term, domain and pageviews.

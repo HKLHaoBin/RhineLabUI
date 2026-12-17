@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-012 / Open Motion
+OPEN MOTION
+
+领域：动效索引
+时间：2026.10 — 2026.11
+角色：独立作者
+访问范围：OPEN SOURCE
+
+以 GitHub Discussions 为内容源的开源动效参考索引，把发现、提交与发布做成可追溯的社区闭环。
+
+要点记录
+1. 原生 JavaScript 前端与 Cloudflare Workers API。
+2. GitHub OAuth 登录与服务端代理发布。
+3. 6 Star，探索、提交与关于页面完整可用。
+
+延伸参考：https://github.com/HKLHaoBin/open-motion
+本文为个人履历与项目记录的精简条目。

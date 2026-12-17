@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-016 / 绳网 Flutter
+YINENGBEI INTER KNOT
+
+领域：跨平台 App
+时间：2026.02 — 2026.05
+角色：独立作者
+访问范围：OPEN SOURCE
+
+基于 Flutter 的跨平台游戏交流论坛，同一代码库覆盖 Android、iOS 与桌面端，已上线 sw.tiwat.cn。
+
+要点记录
+1. Dart 代码约 72 万字节，多端一致体验。
+2. 从零完成全端开发与发布。
+3. 作为 Flutter 跨平台实践样本保留。
+
+延伸参考：https://github.com/HKLHaoBin/yinengbei-inter-knot
+本文为个人履历与项目记录的精简条目。

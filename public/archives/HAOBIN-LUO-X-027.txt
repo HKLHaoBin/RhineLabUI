@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-027 / 云同步与支付
+CLOUD SYNC & PAYMENT
+
+领域：服务端
+时间：2025.01 — 至今
+角色：后端维护
+访问范围：RESTRICTED
+
+奇迹智能英语的账号、同步、授权与支付链路：微信 OpenID / JWT、按命名空间分片同步、正式版授权、季度订阅与财务对账。
+
+要点记录
+1. FastAPI + SQLModel + PostgreSQL + Redis。
+2. 处理真实支付订单核验与生产缓存故障。
+3. 管理后台覆盖课程发布、用户授权与财务。
+
+延伸参考：https://github.com/HKLHaoBin
+本文为个人履历与项目记录的精简条目。

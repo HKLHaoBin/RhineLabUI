@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-033 / QuadWit Arena
+QUADWIT ARENA
+
+领域：AI 对弈研究
+时间：2026.10
+角色：独立开发者
+访问范围：RESTRICTED
+
+QuadWit Arena 6×6 边匹配挑战的 AI 玩家研究：搜索、评分与天梯实验，9 轮迭代全部 6 关通过，总战绩 12 胜 1 负 2 平。
+
+要点记录
+1. 受监督对局：join → 单局 → 复盘 → review.json。
+2. 平均 Judge 110、零跳过，46 个测试通过。
+3. 私有研究项目，仅作脱敏描述。
+
+延伸参考：https://github.com/HKLHaoBin
+本文为个人履历与项目记录的精简条目。

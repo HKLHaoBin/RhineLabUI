@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-018 / 上下文守卫
+CLAUDE CONTEXT GUARD
+
+领域：Agent 工程
+时间：2026.10
+角色：独立作者
+访问范围：OPEN SOURCE
+
+Claude Code 上下文窗口守卫与工程实践参考实现：hooks、Skills、Goal 插件与诊断方法论。
+
+要点记录
+1. 覆盖提交前、压缩前与压缩后三类钩子。
+2. 沉淀三个可复用 Skill 与离线 fixtures。
+3. 明确 fail-open 边界与隐私红线。
+
+延伸参考：https://github.com/HKLHaoBin/claude-context-guard
+本文为个人履历与项目记录的精简条目。

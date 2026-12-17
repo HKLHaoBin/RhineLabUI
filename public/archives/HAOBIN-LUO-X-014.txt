@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-014 / 听感均衡
+HEARING EQ
+
+领域：音频工具
+时间：2026.09
+角色：独立作者
+访问范围：OPEN SOURCE
+
+浏览器内纯音测听工具，按相对听阈生成四段参数 EQ 建议；单页、无后端，数据不出设备。
+
+要点记录
+1. 简化 Hughson–Westlake 阶梯测听流程。
+2. ISO 226 等响加权与半增益补偿。
+3. 前置衰减防削波，结果可一键复制。
+
+延伸参考：https://github.com/HKLHaoBin/hearing-eq
+本文为个人履历与项目记录的精简条目。

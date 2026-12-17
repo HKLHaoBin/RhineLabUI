@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-031 / 天枢
+TIANSHU WORKBENCH
+
+领域：游戏数值
+时间：2026.09 — 2026.12
+角色：上游贡献者
+访问范围：RESTRICTED
+
+本地游戏数值工作台，围绕主体、属性、管道、时间与资源构建节点图。向上游提交 23 个 PR、17 个已合并，并维护公式库。
+
+要点记录
+1. 公式库 46+ 测试与完整 CI。
+2. 覆盖主仓库功能、修复与 Agent 相关改动。
+3. 主仓库私有，公开佐证为 tianshu-formula。
+
+延伸参考：https://github.com/tianshu48/tianshu-formula
+本文为个人履历与项目记录的精简条目。

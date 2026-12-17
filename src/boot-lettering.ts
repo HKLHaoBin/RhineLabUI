@@ -63,6 +63,12 @@ export class BootLettering {
           svg.setAttribute("focusable", "false");
           const path = document.createElementNS(ns, "path");
           path.setAttribute("d", letter.path);
+          const stroke = (letter as { stroke?: number }).stroke;
+          if (stroke) {
+            path.setAttribute("stroke", "currentColor");
+            path.setAttribute("stroke-width", String(stroke));
+            path.setAttribute("stroke-linejoin", "round");
+          }
           svg.append(path);
           cell.append(svg);
         }

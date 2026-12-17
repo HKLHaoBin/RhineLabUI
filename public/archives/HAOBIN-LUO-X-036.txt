@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-036 / 法米利亚姆
+FAMYLIAM EVERYWHERE
+
+领域：音乐与歌词
+时间：2025.02 — 2026.07
+角色：独立作者
+访问范围：RESTRICTED
+
+LyricSphere 的前身：本地音乐与歌词管理系统，支持歌曲 / 专辑 / 歌词 CRUD、LYS 解析、TTML → LYS 转换与 AI 翻译。
+
+要点记录
+1. Flask + 原生前端，约 105 个文件。
+2. 后续演进为公开的 LyricSphere。
+3. 保留完整早期实现与设计脉络。
+
+延伸参考：https://github.com/HKLHaoBin/LyricSphere
+本文为个人履历与项目记录的精简条目。

@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-037 / 歌词格式研究
+LYRIC FORMAT STUDY
+
+领域：格式研究
+时间：2024.11 — 2026.05
+角色：独立作者
+访问范围：OPEN SOURCE
+
+对逐字歌词格式的长期整理：TTML、LYS、QRC 与 Lyricify Syllable 的转换规则、导出纠错与批量处理脚本。
+
+要点记录
+1. 多个开源仓库与 GitHub Actions 自动化。
+2. 为 LyricSphere 的多格式能力打底。
+3. 覆盖顺序编辑、音节合并与格式修正。
+
+延伸参考：https://github.com/HKLHaoBin/Graphically-edit-song-lyric-order
+本文为个人履历与项目记录的精简条目。

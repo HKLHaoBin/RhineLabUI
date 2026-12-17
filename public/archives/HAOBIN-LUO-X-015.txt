@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-015 / 千音谱司
+QINYIN SCORE STEWARD
+
+领域：曲谱工具
+时间：2025.06 — 2026.01
+角色：独立作者
+访问范围：OPEN SOURCE
+
+管理《原神》风物之诗琴曲谱的工具：曲谱码管理、完成率记录、收藏与批量查询，支持局域网手机访问与 exe 打包。
+
+要点记录
+1. 剪贴板自动监控曲谱码与批量查询。
+2. 多随机池独立管理与实时同步。
+3. Flask + Socket.IO + SQLite 自动备份。
+
+延伸参考：https://github.com/HKLHaoBin/Qinyin-Score-Steward
+本文为个人履历与项目记录的精简条目。

@@ -1,0 +1,18 @@
+﻿HAOBIN LUO · PERSONAL ARCHIVE
+FILE X-038 / 手机号归属地
+SPARK PHONE QUERY
+
+领域：大数据实践
+时间：2026.09
+角色：独立作者
+访问范围：OPEN SOURCE
+
+Spark 伪分布式集群（1 master + 2 worker）手机号归属地统计与查询页面，用于大数据课程实践。
+
+要点记录
+1. Spark + Python 完成数据清洗与聚合。
+2. 提供查询页面展示归属地统计结果。
+3. 课程实践样本，代码开源。
+
+延伸参考：https://github.com/HKLHaoBin/spark-phone-query
+本文为个人履历与项目记录的精简条目。

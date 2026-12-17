@@ -19,15 +19,15 @@ from fontTools.pens.transformPen import TransformPen
 from PIL import ImageFont
 
 PHRASES = [
-    ('brand', 'RHINE LAB', 'DemiBold'),
+    ('brand', 'HAOBIN LUO', 'Bold'),
     ('access', 'ACCESS PERMISSION REQUIRED', 'Normal'),
-    ('identity', 'ID CONFIRMED : JOYCE MOORE', 'Normal'),
+    ('identity', 'ID CONFIRMED : HAOBIN LUO', 'Normal'),
     ('request', 'REQUEST RECEIVED', 'Normal'),
     ('processing', 'START PROCESSING...', 'Normal'),
     ('processingGlitch', '              SING...', 'Normal'),
     ('permission', 'PERMISSION AUTHORIZED', 'Normal'),
     ('welcome', 'WELCOME TO', 'Bold'),
-    ('company', 'RHINE LAB.LLC.', 'Bold'),
+    ('company', 'HAOBIN LUO', 'Bold'),
     ('database', 'INTERNAL DATABASE', 'Bold'),
 ]
 
