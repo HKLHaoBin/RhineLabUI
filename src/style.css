@@ -357,7 +357,8 @@ button {
   pointer-events: none;
   transition: opacity 0.8s;
 }
-.system-nav button {
+.system-nav button,
+.system-nav a {
   font-size: 14px;
   line-height: 1;
   min-height: 28px;
@@ -365,9 +366,15 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
+  text-decoration: none;
+  color: inherit;
 }
-.system-nav button:hover {
+.system-nav button:hover,
+.system-nav a:hover {
   color: #9b7247;
+}
+.system-nav a span {
+  font-size: 13px;
 }
 .nav-glyph {
   width: 23px;
@@ -901,6 +908,8 @@ button {
   align-items: center;
   justify-content: space-between;
   transition: background 0.2s;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 .solid-button > span {
   font-size: 11px;
