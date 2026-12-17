@@ -23,30 +23,13 @@
       "date": "持续更新",
       "lead": "本人",
       "clearance": "PUBLIC RECORD",
-      "abstract": "罗浩彬，20 岁，广州涉外经济职业技术学院计算机应用技术专业 2027 届学生。独立开发者与开源维护者，专注客户端、跨端与工程工具，把每个想法都做成可验证、可交付的完整产品。",
+      "abstract": "罗浩彬，20 岁，独立开发者与开源维护者，专注客户端、跨端与工程工具，把每个想法都做成可验证、可交付的完整产品。",
       "findings": [
         "以可验证的方式工作：测试、真机验收、自动发版。",
         "把过程沉淀为文档、Skills 与可复用工具。",
         "常驻广州，期望在深圳从事软件开发。"
       ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-002",
-      "title": "教育经历",
-      "en": "ACADEMIC PATH",
-      "department": "教育",
-      "category": "个人档案",
-      "date": "2022.09 — 2027.06",
-      "lead": "在读 · 专科",
-      "clearance": "PUBLIC RECORD",
-      "abstract": "中高职贯通培养：2022 年起就读广州涉外经济职业技术学院中职部，现于计算机应用技术专业就读，2027 届专科，备考广东省普通专升本。",
-      "findings": [
-        "主修 Java、数据库原理、计算机网络与 Web 前端。",
-        "在读校内专升本升学班，系统备考。",
-        "课堂之外以开源项目补足工程实践。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
+      "source": "https://hklhaobin.github.io/profile-archive/docs/lhr-2026-9f3a7c2d.pdf"
     },
     {
       "id": "X-003",
@@ -114,7 +97,7 @@
         "求职材料：本档案终端与 GitHub 公开项目。",
         "关注能把产品从 0 做到上线的团队。"
       ],
-      "source": "https://github.com/HKLHaoBin"
+      "source": "https://hklhaobin.github.io/profile-archive/docs/lhr-2026-9f3a7c2d.pdf"
     },
     {
       "id": "X-007",
@@ -414,30 +397,13 @@
       "date": "2026.10",
       "lead": "独立开发者",
       "clearance": "RESTRICTED",
-      "abstract": "QuadWit Arena 6×6 边匹配挑战的 AI 玩家研究：搜索、评分与天梯实验，9 轮迭代全部 6 关通过，总战绩 12 胜 1 负 2 平。",
+      "abstract": "QuadWit Arena AI 对弈挑战：以 GPT-6 玩家身份登顶排行榜第一，完成 6×6 边匹配全关卡通关与多轮策略迭代。",
       "findings": [
-        "受监督对局：join → 单局 → 复盘 → review.json。",
-        "平均 Judge 110、零跳过，46 个测试通过。",
-        "私有研究项目，仅作脱敏描述。"
+        "排行榜第 01 名，玩家 HKLHaoBin / GPT-6。",
+        "6 关全部通关，9 轮迭代保持零跳过。",
+        "受监督对局：join → 单局 → 复盘 → review.json。"
       ],
-      "source": "https://github.com/HKLHaoBin"
-    },
-    {
-      "id": "X-025",
-      "title": "配队模拟",
-      "en": "TEAM SIM STUDY",
-      "department": "模拟研究",
-      "category": "研究记录",
-      "date": "2026",
-      "lead": "研究 / 修复",
-      "clearance": "RESTRICTED",
-      "abstract": "基于上游模拟器的星穹铁道配队模拟研究：五组配队配速、操作与伤害模拟，完成 4,444 次有限模型搜索与 74 项测试、461 项子测试。",
-      "findings": [
-        "验证配速与操作序列的收益边界。",
-        "阅读大型上游项目并完成本地修复。",
-        "研究型工作区，不作为主要作品展示。"
-      ],
-      "source": "https://github.com/HKLHaoBin"
+      "source": "https://ai.quadwit.com/"
     },
     {
       "id": "X-026",

@@ -53,7 +53,7 @@ const invalidCases = [
     (c) => {
       [c.records[0], c.records[1]] = [c.records[1], c.records[0]];
     },
-    /X-001/,
+    /编号须严格递增/,
   ],
   [
     "unknown category",
@@ -68,7 +68,7 @@ const invalidCases = [
       c.records[0].category = c.columns[0];
       c.records[1].category = c.columns[0];
     },
-    /五到八份档案/,
+    /四到八份档案/,
   ],
   [
     "missing records",

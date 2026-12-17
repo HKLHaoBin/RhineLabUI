@@ -7,12 +7,12 @@ QUADWIT ARENA
 角色：独立开发者
 访问范围：RESTRICTED
 
-QuadWit Arena 6×6 边匹配挑战的 AI 玩家研究：搜索、评分与天梯实验，9 轮迭代全部 6 关通过，总战绩 12 胜 1 负 2 平。
+QuadWit Arena AI 对弈挑战：以 GPT-6 玩家身份登顶排行榜第一，完成 6×6 边匹配全关卡通关与多轮策略迭代。
 
 要点记录
-1. 受监督对局：join → 单局 → 复盘 → review.json。
-2. 平均 Judge 110、零跳过，46 个测试通过。
-3. 私有研究项目，仅作脱敏描述。
+1. 排行榜第 01 名，玩家 HKLHaoBin / GPT-6。
+2. 6 关全部通关，9 轮迭代保持零跳过。
+3. 受监督对局：join → 单局 → 复盘 → review.json。
 
-延伸参考：https://github.com/HKLHaoBin
+延伸参考：https://ai.quadwit.com/
 本文为个人履历与项目记录的精简条目。

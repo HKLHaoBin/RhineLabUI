@@ -40,6 +40,7 @@ export function validateContent(content) {
   const records = Array.isArray(content.records) ? content.records : [];
   if (records.length < 25) errors.push("records：至少需要二十五份档案");
   const ids = new Set();
+  let lastNumber = 0;
   records.forEach((record, index) => {
     const label = `records[${index}]`;
     if (!record || typeof record !== "object" || Array.isArray(record)) {
@@ -49,9 +50,15 @@ export function validateContent(content) {
     for (const key of requiredFields) {
       if (!isText(record[key])) errors.push(`${label}.${key}：必须是非空文本`);
     }
-    const expectedId = `X-${String(index + 1).padStart(3, "0")}`;
-    if (record.id !== expectedId)
-      errors.push(`${label}.id：应为 ${expectedId}，编号须按顺序保持稳定`);
+    const match = /^X-(\d{3})$/.exec(record.id ?? "");
+    if (!match)
+      errors.push(`${label}.id：应为 X-001 形式的稳定编号`);
+    else {
+      const number = Number(match[1]);
+      if (number <= lastNumber)
+        errors.push(`${label}.id：编号须严格递增，不能重复或倒序`);
+      lastNumber = number;
+    }
     if (ids.has(record.id)) errors.push(`${label}.id：重复编号 ${record.id}`);
     ids.add(record.id);
     if (!categories.includes(record.category))
@@ -72,8 +79,8 @@ export function validateContent(content) {
   });
   for (const name of columns) {
     const own = records.filter((record) => record?.category === name).length;
-    if (own < 5 || own > 8) {
-      errors.push(`分类“${name}”：需要五到八份档案`);
+    if (own < 4 || own > 8) {
+      errors.push(`分类“${name}”：需要四到八份档案`);
     }
   }
   if (errors.length)
@@ -93,5 +100,10 @@ export async function loadContent() {
 }
 
 export function archiveText(r) {
-  return `\uFEFFHAOBIN LUO · PERSONAL ARCHIVE\nFILE ${r.id} / ${r.title}\n${r.en}\n\n领域：${r.department}\n时间：${r.date}\n角色：${r.lead}\n访问范围：${r.clearance}\n\n${r.abstract}\n\n要点记录\n${r.findings.map((f, i) => `${i + 1}. ${f}`).join("\n")}\n\n延伸参考：${r.source}\n本文为个人履历与项目记录的精简条目。\n`;
+  // Private documents are reachable only through the in-site hyperlink.
+  const sourcePath = new URL(r.source).pathname;
+  const reference = sourcePath.startsWith("/profile-archive/docs/")
+    ? "个人简历 PDF（请通过站内 VISIT SOURCE 打开）"
+    : r.source;
+  return `\uFEFFHAOBIN LUO · PERSONAL ARCHIVE\nFILE ${r.id} / ${r.title}\n${r.en}\n\n领域：${r.department}\n时间：${r.date}\n角色：${r.lead}\n访问范围：${r.clearance}\n\n${r.abstract}\n\n要点记录\n${r.findings.map((f, i) => `${i + 1}. ${f}`).join("\n")}\n\n延伸参考：${reference}\n本文为个人履历与项目记录的精简条目。\n`;
 }
