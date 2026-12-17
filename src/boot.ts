@@ -1,5 +1,5 @@
 import { bootMotion } from "./boot-motion";
-import { bootMarkContours } from "./brand";
+import { bootMarkContour } from "./brand";
 import { themeAmount } from "./theme-ui";
 import { BootLettering } from "./boot-lettering";
 
@@ -13,8 +13,10 @@ const arc = (r: number, start: number, sweep: number, x = 960, y = 540) => {
 
 export class BootSequence {
   private nodes: Map<string, HTMLElement> = new Map();
-  private contours: SVGPathElement[];
+  private contour: SVGPathElement;
   private letters: SVGTextElement;
+  private plus: SVGPathElement;
+  private minus: SVGPathElement;
   private brandLines: HTMLElement[];
   private scanPaths: SVGPathElement[];
   private orbitDots: SVGCircleElement[];
@@ -47,11 +49,21 @@ export class BootSequence {
       ".boot-white",
     ].forEach((s) => this.nodes.set(s, stage.querySelector<HTMLElement>(s)!));
     const mark = stage.querySelector<SVGSVGElement>(".boot-logo svg")!;
-    this.contours = Array.from(mark.querySelectorAll("path"));
-    this.contours.forEach((path, i) => {
-      path.setAttribute("d", bootMarkContours[i]);
-      path.setAttribute("pathLength", "1");
+    const original = mark.querySelector("path")!;
+    this.contour = original;
+    this.contour.setAttribute("d", bootMarkContour);
+    this.contour.setAttribute("pathLength", "1");
+    const symbols = mark.querySelector("path:not([pathLength])")!;
+    this.plus = document.createElementNS(ns, "path");
+    this.plus.setAttribute("d", "M44 70h50M69 45v50");
+    this.minus = document.createElementNS(ns, "path");
+    this.minus.setAttribute("d", "M219 70h44");
+    [this.plus, this.minus].forEach((p) => {
+      p.setAttribute("stroke", "currentColor");
+      p.setAttribute("stroke-width", "15");
+      mark.insertBefore(p, symbols);
     });
+    symbols.remove();
     this.letters = mark.querySelector("text")!;
     this.letters.setAttribute("text-anchor", "start");
     this.letters.setAttribute("x", "20");
@@ -123,18 +135,27 @@ export class BootSequence {
     this.opacity(".boot-logo", s.logoOpacity);
     this.el(".boot-logo").style.transform =
       `translate(${s.logo.offsetX}px, 1px)`;
-    this.contours.forEach((contour, i) => {
-      contour.style.strokeDasharray = `${s.logo.length} ${1 - s.logo.length}`;
-      contour.style.strokeDashoffset = String(-s.logo.start);
-      contour.setAttribute(
-        "stroke-width",
-        String(i === 0 ? s.logo.strokeWidth : s.logo.strokeWidth * 0.5),
-      );
-    });
+    this.contour.style.strokeDasharray = `${s.logo.length} ${1 - s.logo.length}`;
+    this.contour.style.strokeDashoffset = String(-s.logo.start);
+    this.contour.setAttribute("stroke-width", String(s.logo.strokeWidth));
     // Preserve the SVG text node once each revealed letter is in place. Replacing
     // it every frame invalidates glyph rasterization under the moving HUD.
     if (this.letters.textContent !== s.logoLetters)
       this.letters.textContent = s.logoLetters;
+    this.plus.style.opacity = this.minus.style.opacity =
+      s.logo.symbolScale > 0 ? "1" : "0";
+    this.plus.setAttribute(
+      "transform",
+      `translate(${s.logo.plusX} 70) rotate(${s.logo.plusAngle}) scale(${s.logo.symbolScale}) translate(-69 -70)`,
+    );
+    this.minus.setAttribute(
+      "d",
+      `M${-s.logo.minusWidth / 2} 0h${s.logo.minusWidth}`,
+    );
+    this.minus.setAttribute(
+      "transform",
+      `translate(${s.logo.minusX} 70) scale(${s.logo.symbolScale})`,
+    );
     this.opacity(".auth-status", s.authOpacity);
     this.authLettering.setText(s.auth);
     this.opacity(".brand", 1);
